@@ -76,6 +76,8 @@ AI4SG Finder is open source under the Apache 2.0 license and citable. It's a sta
 2. **Researchers:** point me to methods or field deployments it's missing.
 3. **Funders and capacity builders:** share it with grantees who face these decisions.
 
+*Added December 2026.* The cases are now run automatically. A [case harness](https://github.com/ashitpatel/ai4sgfinder/blob/main/tests/cases/README.md) sends each case's answers to the assistant one turn at a time, records what every turn costs in tokens, and checks the class or verdict it reaches. In the [first full run](https://github.com/ashitpatel/ai4sgfinder/blob/main/tests/cases/baseline.md), 24 of the 25 cases reached their expected answer. The miss was the snare-patrol case: the assistant put the patrol game before the risk model, the case's named "most likely confusion". The prompt now handles that case, and three reruns got it right. The run also showed what a session costs: every turn rereads the whole assistant, about 68,000 tokens, almost all from the prompt cache, and an interview case came to about US$0.32 at list prices.
+
 Corrections and suggestions are welcome as [issues on GitHub](https://github.com/ashitpatel/ai4sgfinder/issues).
 
 {% include series.html %}

@@ -51,6 +51,8 @@ This matches what J-PAL tells its own researchers to look for in a partner: enou
 
 If the answer to any of the three is no, an evaluator is not the next step. Run the pilot from Follow-up 3 with a build partner, start recording the outcome, and plan the next expansion so it can be staged. That work is what makes a program ready later.
 
+*Added December 2026.* **Not every question needs an evaluator.** "Does the program work at all?" needs a randomized trial and a research partner. "Does this change make it work better?" often doesn't. A program that reaches people by WhatsApp, text message or an app can test a new message, timing or tone against the current one in weeks. [Evidential](https://www.evidential.dev), a free, open-source experiment engine from IDinsight and The Agency Fund, handles the random assignment and analysis and can learn which version works as it runs; a spreadsheet does the job for a small test. Its makers say it isn't meant for one-off trials of whether a program works, which keeps the two questions apart. The finder's pilot design and tools follow-ups now point to it where it fits.
+
 ## Step 4: Write the brief
 
 Follow-up 6 drafts a one-page brief. Ask for it after the recommendation; it will first ask, in one turn, for anything the interview didn't cover. The brief now includes:
