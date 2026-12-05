@@ -4,6 +4,7 @@ Each release on GitHub attaches the ready-to-use files from `dist/` and, from 1.
 
 ## Unreleased
 
+- **Evidential** (checked 2026-12-05), the free, open-source experiment engine for nonprofits from IDinsight and The Agency Fund, joins the playbook: as a Class 8 tool for programs delivered by WhatsApp, text message or an app whose data sits in a database (A/B tests, multi-armed and contextual bandits, random assignment and live results; self-hostable), and as a partner offering hands-on help, free for a first experiment. Pilot design gains A/B tests of a change against current practice for digital programs, and the funder review's rule for AI that is the program separates comparing versions of a tool from showing it works. Its makers say it isn't for one-off trials of whether a program works, and its published partner results are its makers' own, so they aren't cited.
 - **Tools mode proposed** ([plan](docs/plans/tools-mode.md)): a local package and MCP server alongside today's chat setup, from the same reference files.
 - **Case harness in the repo** ([tests/cases](tests/cases/README.md)): runs any or all of the 25 worked cases through Claude Code, logs tokens, cost and time per turn, and grades the class or verdict against `expected.json`.
 - **Chat-mode baseline** ([baseline.md](tests/cases/baseline.md)): 24 of 25 cases reached their expected outcome (Case 15 put the patrol game before the risk model); each turn read about 68,000 tokens, 98% of them from the cache; about US$0.32 an interview case and US$0.11 a funder review at list prices.
