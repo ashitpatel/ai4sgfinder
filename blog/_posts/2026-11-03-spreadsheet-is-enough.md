@@ -6,7 +6,7 @@ series: finder
 date: 2026-11-03 00:03:00 +0000
 ---
 
-*Part 4 of 11 in a series on [AI4SG Finder](https://github.com/ashitpatel/ai4sgfinder).*
+*Part 4 of 12 in a series on [AI4SG Finder](https://github.com/ashitpatel/ai4sgfinder).*
 
 Recommending a method is the easy part. The hard part is showing why it fits, and being honest about when a spreadsheet would do almost as well.
 
@@ -58,16 +58,7 @@ The replays show what a model gains; a fifth workbook, [cost of ownership](https
 
 Real figures are scarce. A search of published deployments found [twenty that report something](https://github.com/ashitpatel/ai4sgfinder/blob/main/prompt/knowledge/playbook.md#others-setups-what-has-been-published) about who built them, how long it took or what happened later, and none that reports what its model cost to build. The few costs published are for whole systems: Denver paid US$350,000 for a school-choice system that took four months to build and about US$575,000 a year to support, and the Swiss city of Aarau published every franc and staff hour of its participatory budget. The most telling setup is a warning: in Flint, model-guided digs found lead pipes at 70% of homes, and after a new contractor set the model aside, at 15%.
 
-*Added December 2026.* **Ready-made tools, where they exist.** For some decisions a program no longer needs a programmer to try the method. A check of what is free and maintained found these, now named in the assistant's [build options](https://github.com/ashitpatel/ai4sgfinder/blob/main/prompt/knowledge/playbook.md#software-by-class) with their limits:
-
-- **Patrols:** [EarthRanger](https://www.earthranger.com), free to use, maps ranger, sensor and collar data live, and began merging with [SMART](https://smartconservationtools.org) patrol records in 2025.
-- **Flood triggers:** [Google Flood Hub](https://sites.research.google/floods/) gives free river forecasts, and the Red Cross 510 team publishes an open-source [trigger portal](https://github.com/rodekruis/IBF-system) for early-action plans. A forecast still has to be checked against local records before it triggers anything.
-- **Budget votes:** [Decidim](https://decidim.org) and [CONSUL Democracy](https://consuldemocracy.org) are open-source platforms that cities use for participatory budgets. Neither counts by equal shares, so the votes have to be exported and counted with the free tools at [equalshares.net](https://equalshares.net).
-- **Testing a change:** WhatsApp and text-message platforms such as [Glific](https://glific.github.io/docs/docs/Product%20Features/Flows/Flow%20Actions/Split%20By/Random%20Chance%20for%20AB%20Tests) and [TextIt](https://help.textit.com/en/article/ab-testing-your-flows-1eyi254/) can split people at random inside a message flow, [Evidential](https://www.evidential.dev) runs A/B tests and adaptive experiments on a program's own data, and J-PAL's free [power calculator](https://j-pal.shinyapps.io/power-app/) says how many people a test needs.
-- **Routing:** [Routific](https://www.routific.com/pricing) plans delivery routes in a web browser, free up to 100 orders a month and paid above that.
-- **Housing waitlists:** [Bloom Housing](https://github.com/bloom-housing/bloom), an open-source affordable-housing portal, includes a lottery.
-
-Nothing ready-made turned up for matching, restless bandits, network seeding or targeting by effect; those still need the code libraries and someone to run them. And a tool doesn't settle the earlier question. In the test runs, the assistant often called these tools optional or more than a program needs, and kept the spreadsheet where it was enough.
+*Added December 2026.* **Ready-made tools, where they exist.** For some decisions, free tools now cover part of the work: testing a change, running a patrol map, a flood trigger, a budget vote or delivery routes. [Part 12]({{ site.baseurl }}/ready-made-tools/) describes them, how to start with each, and where they fall short.
 
 ## When the answer is no model
 

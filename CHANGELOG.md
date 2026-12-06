@@ -4,7 +4,7 @@ Each release on GitHub attaches the ready-to-use files from `dist/` and, from 1.
 
 ## Unreleased
 
-- **Blog:** Part 4 names the ready-made tools now in Follow-up 4 (EarthRanger, Flood Hub, the 510 trigger portal, Decidim, CONSUL, Glific, TextIt, Evidential, J-PAL's power calculator, Routific, Bloom Housing), with their limits.
+- **Blog Part 12, [*Ready-made tools*](https://ashitpatel.github.io/ai4sgfinder/ready-made-tools/):** the tools now in Follow-up 4, grouped as upstream (testing whether a method is worth it: the replay kit, the cost worksheet, J-PAL's power calculator, Glific, TextIt and Evidential) and downstream (running it: SMART and EarthRanger, Flood Hub and the 510 trigger portal, Decidim and CONSUL, Routific, Bloom Housing, the monthly health check), each with who runs it, cost, how to start and its limit, and where nothing ready-made exists. Part 4's tools passage becomes a pointer to it; the other posts count twelve parts.
 
 ## 1.12.0 — 2026-12-05
 
