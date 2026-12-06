@@ -2,6 +2,10 @@
 
 Each release on GitHub attaches the ready-to-use files from `dist/` and, from 1.7.0, the replay kit's workbooks. The version lives in [`VERSION`](VERSION).
 
+## Unreleased
+
+- **Blog:** Part 4 names the ready-made tools now in Follow-up 4 (EarthRanger, Flood Hub, the 510 trigger portal, Decidim, CONSUL, Glific, TextIt, Evidential, J-PAL's power calculator, Routific, Bloom Housing), with their limits.
+
 ## 1.12.0 — 2026-12-05
 
 - **Snares and patrols (Case 15):** when something hidden must be found and the people responsible adapt, the assistant now recommends Class 12 first with a Class 3 layer, unless each place's value is already known (then Class 3, as in Case 3). The rule is in the system prompt's Filter 3 mapping and space-and-risk narrowing, the kickoff and taxonomy Section 2, which also asks the narrowing question even when answers seem to cover it. Case 15 passed in 3 of 3 reruns, Case 3 in 2 of 2. To fit, the system prompt drops a redundant sentence and the kickoff drops "(verified)" from its evidence label.
