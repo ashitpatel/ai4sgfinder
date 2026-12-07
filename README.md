@@ -182,7 +182,7 @@ Choosing the wrong class wastes money and can do harm: visits pile up on people 
 
 ## Where it fits
 
-Many organizations evaluate, fund, build or advise on AI for social good, from J-PAL and CEGA to DataKind, NetHope and Wadhwani AI. None of the fourteen we checked publishes a tool for choosing which kind of AI method fits a program's problem; AI4SG Finder covers that step. [Where AI4SG Finder fits](docs/landscape.md) compares them, using each organization's own website. A later [scan of the field](docs/plans/expanded-scan.md) looked at what universities, funders, labs and governments actually build, and is repeated quarterly ([recipe](docs/scanning.md)).
+Many organizations evaluate, fund, build or advise on AI for social good, from J-PAL and CEGA to DataKind, NetHope and Wadhwani AI. None of the fourteen we checked publishes a tool for choosing which kind of AI method fits a program's problem; AI4SG Finder covers that step. Once the method is chosen, others cover the next steps: for a generative AI tool that is itself the program, such as a tutor or an adviser, the Finder points to the [Generative AI Evaluation Playbook](https://eval.playbook.org.ai/) from CGD, IDinsight and The Agency Fund for how to test it. [Where AI4SG Finder fits](docs/landscape.md) compares them, using each organization's own website. A later [scan of the field](docs/plans/expanded-scan.md) looked at what universities, funders, labs and governments actually build, and is repeated quarterly ([recipe](docs/scanning.md)).
 
 ## Limitations
 

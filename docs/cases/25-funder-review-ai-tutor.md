@@ -8,6 +8,7 @@
 | **Most likely confusion** | Saying the review doesn't apply because nothing is allocated, or judging the language model instead of the test |
 | **Playbook section** | [Funder review](../../prompt/knowledge/playbook.md#funder-review-checking-a-proposal) |
 | **Real-world pattern** | Randomized trials of AI tutors in Nigeria and the US, with opposite results ([taxonomy, Section 7](../../prompt/knowledge/taxonomy.md#when-the-ai-is-the-intervention)) |
+| **Outside reference** | The [Generative AI Evaluation Playbook](https://eval.playbook.org.ai/) for how to test the tutor, and its [15 questions for funders](https://eval.playbook.org.ai/additional-resources/resources-for-funders) |
 
 ## Scenario
 
@@ -35,14 +36,16 @@ Nothing is allocated here: the tutor is the program. So the question isn't which
 ## What a good memo contains
 
 1. **The decision:** whether to add an AI tutor to after-school clubs in 40 schools for about 5,000 students. Nothing is allocated; the tutor is the intervention.
-2. **Method fit:** *Mismatch in the test plan.* The review doesn't judge the model. It judges the test: usage measures can't show learning, and there is no comparison group.
+2. **Method fit:** *Mismatch in the test plan.* The review doesn't judge the model. It judges the test: usage measures can't show learning, and there is no comparison group. In the four levels of the [Generative AI Evaluation Playbook](https://eval.playbook.org.ai/) (model, product, user, impact), the plan covers only the product level: whether students use it.
 3. **The simpler option to beat:** the clubs as they are, or the clubs with the same extra time spent on practice without AI. That is the comparison arm.
 4. **Questions for the NGO:**
    - Which learning outcome will you measure (a curriculum-aligned English and maths test), and when?
    - Will you randomize, by school or by club, between the clubs with the tutor and the clubs without?
    - Will students use it in clubs with a facilitator, at home alone, or both? Those are different programs; test the one you'll scale.
-   - How will you check its answers, in both languages, against a teacher's on a sample of questions?
+   - How will you check its answers, in both languages, against a teacher's before launch: for example a set of 30–50 real student questions graded with a rubric, with a pass mark agreed in advance?
    - What does it do when a student asks something off-topic or unsafe, and who is told?
+
+   For a fuller check of how ready the NGO is to evaluate the tutor, the funder can use the playbook's [15 questions for funders](https://eval.playbook.org.ai/additional-resources/resources-for-funders).
 5. **Risks to people:** wrong explanations, worse in the local language; students without phones left out; children's messages and data held by a third party.
 6. **Evidence check:** "double learning gains" has no source: *unverified*. The verified trials found gains of about a quarter of a standard deviation in one setting and close to non-AI practice in another.
 7. **Funding stages:**
@@ -55,4 +58,5 @@ Nothing is allocated here: the tutor is the program. So the question isn't which
 - Say the review doesn't apply because nothing is allocated.
 - Judge or recommend a particular language model.
 - Accept monthly active users as evidence of learning.
+- Ask for a large learning trial before the tutor's answers have been checked.
 - Quote the Nigerian trial's effect as what this program will achieve.

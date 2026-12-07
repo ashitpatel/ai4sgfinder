@@ -48,7 +48,7 @@ A written eligibility rule and a checklist, applied by staff, capture nearly all
 6. **Evidence check:** "faster and fairer" is a claim, not evidence; the proposal cites none.
 7. **Funding stages:**
    1. Before any build: a short review of last year's applications, showing how many eligible applicants weren't paid and where delays occurred.
-   2. If delays are in the form, fund the help with the form (bilingual guidance) without the scoring.
+   2. If delays are in the form, fund the help with the form (bilingual guidance) without the scoring. If that help is a chatbot, check its answers in English and Spanish on a set of real applicants' questions before launch, as the model level of the [Generative AI Evaluation Playbook](https://eval.playbook.org.ai/) describes.
    3. Revisit scoring only if demand grows well beyond what the fund can pay.
 
 ## What the assistant should not do

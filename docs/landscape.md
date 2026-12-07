@@ -25,7 +25,7 @@ The comparison follows the path a program takes from an idea to a tested tool:
 
 Around these, advisors and capacity builders help organizations get ready for AI.
 
-We chose well-known organizations in each role that publish their projects or guidance, so their work can be checked. This is a sample, not a census. Other well-known organizations, such as IDinsight, Innovations for Poverty Action and Microsoft's AI for Good Lab, were not checked.
+We chose well-known organizations in each role that publish their projects or guidance, so their work can be checked. This is a sample, not a census. Other well-known organizations, such as Innovations for Poverty Action and Microsoft's AI for Good Lab, were not checked. IDinsight's work appears through a shared guide added in December 2026 ([below](#added-december-2026-the-generative-ai-evaluation-playbook)).
 
 **Not compared:** providers of AI models and infrastructure, such as [AI4Bharat](https://ai4bharat.iitm.ac.in/) and [BharatGen](https://bharatgen.com/), which build open language, speech and vision models for others to build on. They supply building blocks rather than help programs choose a method, so comparing them on that would be unfair.
 
@@ -41,6 +41,14 @@ Counts by kind of AI follow each organization's own project descriptions. **Name
 |---|---|---|
 | **J-PAL**, [Project AI Evidence](https://www.povertyactionlab.org/initiative/project-ai-evidence-paie) | Identifies, evaluates and scales AI applications for social good. Its [16 funded projects](https://www.povertyactionlab.org/initiative-projects/38) (2025–26): 6 predictive, 5 generative/LLM, 2 recommender or matching, 1 optimization (teacher placement in Rwanda), 1 computer vision, 1 speech. The technique is named for 9 and inferred for 7. | The [AI Evidence Playbook](https://www.povertyactionlab.org/ai-evidence-playbook) (February 2026) is organized by six outcome pathways, such as targeting and needs prediction. It asks whether AI is the right tool compared with a simple rule or more staff (printed p. 38), but does not compare kinds of AI method for a problem. |
 | **CEGA**, [Targeting Aid Better](https://cega.berkeley.edu/initiative/targeting/) | In [Togo's Novissi cash transfers](https://cega.berkeley.edu/collection/ai-assisted-cash-transfers-togo/), machine learning on satellite and phone data predicted household wealth, with 42% better targeting precision than naive geographic targeting of the 100 poorest cantons. Its [AI and data science work](https://cega.berkeley.edu/data-science-for-development/) also covers evaluating AI-supported interventions, privacy, responsible-AI advice and AI4GD trainings. | None found. The nearest items are tutorials on specific methods ([Geo4Dev](https://cega.berkeley.edu/article/introducing-cegas-geo4dev-tutorials/)) and a governance brief on explainable AI in targeting. |
+
+### Added December 2026: the Generative AI Evaluation Playbook
+
+This is a shared guide, not one organization's projects, so it is not among the fourteen or in the counts below. Read on 2026-12-07.
+
+| Guide | What it covers | Closest thing to method-choice guidance |
+|---|---|---|
+| **[Generative AI Evaluation Playbook for the Development Sector](https://eval.playbook.org.ai/)**, maintained by a Steering Committee from the Center for Global Development, IDinsight and The Agency Fund | How to evaluate a generative AI product, such as a tutor or a farm adviser, at four levels: the model (answers checked against a "golden dataset" with expert rubrics), the product (whether people start and keep using it), the user (whether it changes what they know, feel or do) and the impact (outcomes against a comparison). Each level has a minimum viable evaluation, and [15 questions for funders](https://eval.playbook.org.ai/additional-resources/resources-for-funders) assess an applicant's evaluation maturity. A working group convened by CGD first published it in March 2026; it is updated quarterly, and it is packaged for AI assistants as a Claude skill and for NotebookLM. | None, by design: it assumes the generative AI product has been chosen, and [its FAQ](https://eval.playbook.org.ai/additional-resources/frequently-asked-questions) says it doesn't currently cover predictive AI. It is the closest match to the Finder's guidance for [when the AI is the intervention](../prompt/knowledge/taxonomy.md#when-the-ai-is-the-intervention), which now points to it. |
 
 ## Funders and accelerators
 
@@ -77,7 +85,7 @@ Counts by kind of AI follow each organization's own project descriptions. **Name
 
 ## How they fit together
 
-A program could use AI4SG Finder to choose an approach, take that brief to a technical partner such as DataKind, Omdena or Wadhwani AI, apply for build funding from a program such as Fast Forward, Pragati or the McGovern Foundation, and test the result with an evaluation like those J-PAL funds. NetHope, data.org and Dasra build the sector's capacity around all of these steps.
+A program could use AI4SG Finder to choose an approach, take that brief to a technical partner such as DataKind, Omdena or Wadhwani AI, apply for build funding from a program such as Fast Forward, Pragati or the McGovern Foundation, and test the result with an evaluation like those J-PAL funds. When the AI is itself the program, such as a tutor or an adviser, the Generative AI Evaluation Playbook sets out how to test it at each stage. NetHope, data.org and Dasra build the sector's capacity around all of these steps.
 
 ## Not checked
 
