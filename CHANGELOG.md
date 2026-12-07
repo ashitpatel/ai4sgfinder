@@ -2,7 +2,7 @@
 
 Each release on GitHub attaches the ready-to-use files from `dist/` and, from 1.7.0, the replay kit's workbooks. The version lives in [`VERSION`](VERSION).
 
-## Unreleased
+## 1.13.0 — 2026-12-07
 
 - **Evaluation hand-off** ([playbook](prompt/knowledge/playbook.md#evaluation-hand-off-when-the-ai-is-the-program)): when the AI is itself the program, the assistant offers, after the recommendation or the funder memo, a prompt filled in from the user's answers. The user pastes it into an assistant that has the Generative AI Evaluation Playbook (NotebookLM or the playbook's Claude skill first), which then guides them through the four levels using only the playbook, citing a section for each point. The Finder doesn't run that guide or reproduce the playbook's text, which has no license. Case 26 shows a filled-in example; Case 25 offers it to the funder.
 - **Language and speech models as input layers** ([taxonomy, Section 6](prompt/knowledge/taxonomy.md#6-input-layers)): when a tool feeding a decision is built on a language or speech model, such as transcription, translation, a chatbot's flag or language-model labels, the assistant points to the Generative AI Evaluation Playbook's model level as a way to measure it on the program's own data: 30–50 real inputs per language with expert answers, a rubric that includes the most harmful error, a pass mark set in advance, and a recheck after every change. The funder review's input-layer question points to the same thing.
