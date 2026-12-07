@@ -46,6 +46,8 @@ Nothing is allocated here: the tutor is the program. So the question isn't which
    - What does it do when a student asks something off-topic or unsafe, and who is told?
 
    For a fuller check of how ready the NGO is to evaluate the tutor, the funder can use the playbook's [15 questions for funders](https://eval.playbook.org.ai/additional-resources/resources-for-funders).
+
+   After the memo, the assistant offers the [evaluation hand-off](../../prompt/knowledge/playbook.md#evaluation-hand-off-when-the-ai-is-the-program), filled in for a funder reviewing a proposal: the tutor, about 5,000 students, English and the local language on WhatsApp, usage as the only evidence so far, and the funder's need for evidence of learning before scaling.
 5. **Risks to people:** wrong explanations, worse in the local language; students without phones left out; children's messages and data held by a third party.
 6. **Evidence check:** "double learning gains" has no source: *unverified*. The verified trials found gains of about a quarter of a standard deviation in one setting and close to non-AI practice in another.
 7. **Funding stages:**

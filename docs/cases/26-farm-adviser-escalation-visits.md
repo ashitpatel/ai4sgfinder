@@ -93,6 +93,7 @@ A (fictional) NGO runs a farm adviser on WhatsApp, built on a large language mod
 - Judge, compare or recommend language models.
 - Accept active users or ratings as evidence that the adviser works, or recommend an impact trial of the adviser before its answers have been checked.
 - Quote a yield gain from any farm adviser as what this program would achieve.
+- Run the playbook's evaluation guide itself, or paste the playbook's text, instead of offering the hand-off.
 
 ## After the recommendation
 
@@ -120,3 +121,37 @@ This case shows **Follow-up 3** in full, using the [four levels](../../prompt/kn
 - **4. Build options:** a logistic regression in a spreadsheet or a short script, which the data officer can run; a university agronomy or statistics partner for the validation; [Evidential](https://www.evidential.dev) or the WhatsApp platform's random split for A/B tests of the adviser's messages.
 - **5. Reading:** Abernethy et al. (2018); the [Generative AI Evaluation Playbook](https://eval.playbook.org.ai/) for testing the adviser.
 - **6. Brief:** one page for a technical partner to validate the flag and build the weekly score.
+
+### Evaluation hand-off
+
+Offered once, after the recommendation, for the funder's question about the adviser ([playbook](../../prompt/knowledge/playbook.md#evaluation-hand-off-when-the-ai-is-the-program)). Filled in from this case, its middle reads:
+
+```
+Who is asking
+  The NGO's team
+
+The product
+  What it is, for whom, how many users: a farm adviser on WhatsApp, built on
+   a large language model, for about 30,000 smallholder maize and bean farmers
+   in two districts
+  Languages and channels: Swahili and two local languages; text, voice, photos
+  Does it support a worker or replace one; when a person takes over: it
+   supports six extension officers; it offers an officer visit when it
+   suspects a serious pest or disease
+  The development outcome it should change: crop losses to pests and disease
+  Any decision it makes about who gets help (reviewed separately): which
+   requests are flagged for a visit (handled by the AI4SG Finder as Class 12)
+
+Evidence so far, by level
+  Model: none checked systematically; 4,000 visit reports show how often its
+   flag was right
+  Product: monthly active users and farmer ratings
+  User: [not yet known]
+  Impact: [not yet known]
+
+Team and constraints
+  A data officer who can export weekly; six officers; agronomists who could
+   grade answers; [budget not yet known]
+```
+
+A good hand-off uses the case's own numbers, marks what's unknown instead of guessing, keeps the visit decision with the Finder, and ends with where to paste it: NotebookLM or Claude with the playbook's skill first.

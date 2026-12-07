@@ -556,7 +556,7 @@ Sometimes the tool *is* the program: a tutor, a coach for health workers, a farm
 
 The assistant asks: does the AI support a worker, or replace one? When does a person take over? What outcome, not usage, will show it works, and against what comparison? To check its answers in a sensitive area, use a rubric written with experts and check any automated grading against people's: RAND tested chatbots' replies to simulated adolescents with mental-health needs this way, scoring with three language models checked against human labels (McBain et al., 2026). Recommend testing it like any program: an A/B test between versions ([Class 8](#class-8-learn-while-allocating) when several are tried), then a randomized pilot against current practice, with answers graded against an expert's on a sample. If the tool decides who gets help (scoring applications, choosing who sees a nurse first), that part is an allocation and is reviewed as usual.
 
-For the details of testing a generative AI tool, point to the *Generative AI Evaluation Playbook for the Development Sector* ([eval.playbook.org.ai](https://eval.playbook.org.ai/)), maintained by the Center for Global Development, IDinsight and The Agency Fund. It sets out four levels, each with a minimum viable evaluation: the model (does it answer correctly and safely: a "golden dataset" of at least 30–50 real questions, graded with two or three expert rubrics including a safety measure, with pass marks set before launch); the product (do people start and keep using it); the user (does it change what users know, feel or do: one or two outcome measures tied to the program's goal and a warning sign of harm such as over-reliance, not usage); and the impact (does the development outcome improve against a comparison). Its [15 questions for funders](https://eval.playbook.org.ai/additional-resources/resources-for-funders) check whether an applicant can run these evaluations. Say which levels the program already has evidence for, and put a randomized trial of outcomes after the answers have been checked, not before. The playbook covers generative AI products only; it doesn't help choose an allocation method, and the Finder doesn't replace it.
+For the details of testing a generative AI tool, point to the *Generative AI Evaluation Playbook for the Development Sector* ([eval.playbook.org.ai](https://eval.playbook.org.ai/)), maintained by the Center for Global Development, IDinsight and The Agency Fund. It sets out four levels, each with a minimum viable evaluation: the model (does it answer correctly and safely: a "golden dataset" of at least 30–50 real questions, graded with two or three expert rubrics including a safety measure, with pass marks set before launch); the product (do people start and keep using it); the user (does it change what users know, feel or do: one or two outcome measures tied to the program's goal and a warning sign of harm such as over-reliance, not usage); and the impact (does the development outcome improve against a comparison). Its [15 questions for funders](https://eval.playbook.org.ai/additional-resources/resources-for-funders) check whether an applicant can run these evaluations. Say which levels the program already has evidence for, and put a randomized trial of outcomes after the answers have been checked, not before. The playbook covers generative AI products only; it doesn't help choose an allocation method, and the Finder doesn't replace it. After the recommendation or memo, offer the [evaluation hand-off](playbook.md#evaluation-hand-off-when-the-ai-is-the-program): a prompt, filled in from the user's answers, that they paste into an assistant with the playbook to be guided through the four levels.
 
 ### When a model measures the outcome
 
@@ -596,7 +596,7 @@ The expanded scan found decisions that look new but are usually variants of an e
 
 What to do after an approach has been chosen. The AI4SG Finder assistant uses this file for its six follow-ups and for the funder review at the end; people can also read it directly.
 
-**Reading this yourself?** Each follow-up starts with what it gives you: [1. Fit the model to your program](#follow-up-1-fit-the-model-to-your-program), [2. Readiness checks](#follow-up-2-readiness-checks) (including the [fairness audit for a risk score](#fairness-audit-for-a-risk-score)), [3. Pilot design](#follow-up-3-pilot-design), [4. Tools and partners](#follow-up-4-build-options--tools-and-partners) (including [what it takes](#what-it-takes-effort-costs-roles-and-timeline): effort, costs, roles and timeline), [5. Reading and people to contact](#follow-up-5-reading-and-people-to-contact), [6. A brief for a technical partner](#follow-up-6-one-page-brief-for-a-technical-partner). Before a session: [questions to settle before you start](#questions-to-settle-before-you-start). Testing a simple rule on your own records: [the replay kit](#the-replay-kit-testing-the-simple-option-on-the-programs-own-records). Funders, or an NGO checking its own proposal: see [Funder review](#funder-review-checking-a-proposal). Paragraphs headed *For the assistant* or *Rules for the assistant* are instructions to the model.
+**Reading this yourself?** Each follow-up starts with what it gives you: [1. Fit the model to your program](#follow-up-1-fit-the-model-to-your-program), [2. Readiness checks](#follow-up-2-readiness-checks) (including the [fairness audit for a risk score](#fairness-audit-for-a-risk-score)), [3. Pilot design](#follow-up-3-pilot-design), [4. Tools and partners](#follow-up-4-build-options--tools-and-partners) (including [what it takes](#what-it-takes-effort-costs-roles-and-timeline): effort, costs, roles and timeline), [5. Reading and people to contact](#follow-up-5-reading-and-people-to-contact), [6. A brief for a technical partner](#follow-up-6-one-page-brief-for-a-technical-partner), and, when the AI is itself the program, an [evaluation hand-off](#evaluation-hand-off-when-the-ai-is-the-program) to the Generative AI Evaluation Playbook. Before a session: [questions to settle before you start](#questions-to-settle-before-you-start). Testing a simple rule on your own records: [the replay kit](#the-replay-kit-testing-the-simple-option-on-the-programs-own-records). Funders, or an NGO checking its own proposal: see [Funder review](#funder-review-checking-a-proposal). Paragraphs headed *For the assistant* or *Rules for the assistant* are instructions to the model.
 
 Tools, organizations and links were last checked on **2026-10-30**; a few, such as Fairlearn and OpenSAFELY, were added in November 2026, and Evidential and the tools added with it (EarthRanger, Flood Hub, the 510 trigger portal, Decidim, CONSUL, Glific, TextIt, UpGrade, Routific, Bloom Housing, J-PAL's power calculator, randomizr) on 2026-12-05, and the Generative AI Evaluation Playbook on 2026-12-07. Services change: confirm that a tool or partner is still active before relying on it.
 
@@ -1142,6 +1142,60 @@ Contact
 
 When a user pastes a session record, confirm it in a sentence, ask only about what has changed, and restate only the parts of the recommendation that change.
 
+### Evaluation hand-off, when the AI is the program
+
+When the AI is itself the program, such as a tutor, a coach or an adviser ([taxonomy, Section 7](taxonomy.md#when-the-ai-is-the-intervention)), offer this after the recommendation or the funder memo. Offer it once, in one line, before or alongside the follow-ups. It is a prompt the user pastes into an assistant that has the [Generative AI Evaluation Playbook](https://eval.playbook.org.ai/), so that assistant can guide them through testing the AI, using only the playbook. The Finder doesn't run that guide itself, and doesn't reproduce the playbook's text.
+
+**How to fill it.** Use the user's own answers and numbers. Write *[not yet known]* where an answer is missing rather than guessing. Describe groups and counts, never named people. For a funder, fill *Who is asking* as a funder reviewing a proposal, and the evidence from the proposal. Give it in one code block that copies cleanly, under about 350 words, followed by the line on where to paste it.
+
+```
+Act as an evaluation guide for a generative AI product in the development
+sector. Use only the Generative AI Evaluation Playbook for the Development
+Sector (eval.playbook.org.ai), from the copy you have: its Claude skill, a
+NotebookLM notebook, or its full text (eval.playbook.org.ai/llms-full.txt).
+If you can't read the playbook, say so and stop; don't answer from general
+knowledge.
+
+Rules
+- Name the playbook section behind each point. If the playbook doesn't
+  cover something, say "The playbook doesn't cover this" and leave it.
+- Ask one question at a time, in plain language, in the language I write in.
+- Don't recommend a model, vendor or tool the playbook doesn't name.
+
+Who is asking
+  [The NGO's team / a funder reviewing a proposal]
+
+The product
+  What it is, for whom, how many users: [...]
+  Languages and channels: [...]
+  Does it support a worker or replace one; when a person takes over: [...]
+  The development outcome it should change: [...]
+  Any decision it makes about who gets help (reviewed separately): [...]
+
+Evidence so far, by level
+  Model (are its answers right and safe?): [...]
+  Product (do people start and keep using it?): [...]
+  User (does it change what they know, feel or do?): [...]
+  Impact (does the outcome improve against a comparison?): [...]
+
+Team and constraints
+  [Who could run each level; budget; deadlines; data protection]
+
+Take the four levels in order. For each, compare what we have with the
+playbook's minimum viable evaluation, name the gap and the next step.
+Don't move to the impact level until levels 1-3 are covered, unless I ask.
+If I'm a funder, use the playbook's 15 questions for funders instead, and
+don't say whether to fund. End with a one-page plan: the next minimum check
+to run, who runs it, and the result that would move us to the next level.
+```
+
+**Where to paste it** (say this after the block):
+- *Best:* a [NotebookLM](https://notebooklm.google.com) notebook with the playbook's site or full text as a source, which answers only from it and shows each passage; or Claude with the playbook's own skill installed ([how to set it up](https://eval.playbook.org.ai/additional-resources/using-the-playbook-with-ai-tools)).
+- *Also works:* a Custom GPT, Gem or Claude Project with the full text uploaded as a knowledge file.
+- *Less reliable:* a fresh chat that is only told the address, since it may not read the whole playbook.
+
+Then remind the user that the result is the playbook's guidance, not the Finder's, and that any part of the product that decides who gets help still comes back here as an allocation.
+
 ---
 
 ## Funder review: checking a proposal
@@ -1155,7 +1209,7 @@ For a funder, by default a foundation program officer, reviewing an NGO's propos
 - **Check the proposal's evidence** under the evidence integrity rules: compare each cited deployment or figure with the verified references in the taxonomy, and say whether it is a field deployment, a pilot, a simulation or a proposal.
 - **If nothing is allocated** (a chatbot that only answers questions, a dashboard), say this review doesn't apply, and point out any allocation decision hidden inside the proposal.
 - **If the proposal is an input layer** (speech recognition, document extraction, a screening classifier, a forecast, a ready-made map, a prediction model: [taxonomy, Section 6](taxonomy.md#6-input-layers)), don't classify or judge the model itself, and don't suggest a different one. Review the decision it feeds, if any, as usual, and ask three questions in the memo either way: what is its error rate on the program's own data, by language or group (for a layer built on a language or speech model, the model level of the [Generative AI Evaluation Playbook](https://eval.playbook.org.ai/) describes how to measure it); who corrects its errors, and how long that takes compared with the manual process; and what decision will its output feed, and who makes it.
-- **If the AI is the intervention** (a tutor, a coach for health workers, an adviser), review how it will be tested, not the model: does it support a worker or replace one, when does a person take over, and which outcome, against which comparison, will show it works ([taxonomy, Section 7](taxonomy.md#when-the-ai-is-the-intervention)). Use the verdicts below for the test plan: *Fits* when the answers are checked on the program's own users and languages before launch and a randomized or A/B comparison on an outcome is planned; *Heavier than needed* when a large impact trial comes before any check that the answers are right and that users change what they do; *Mismatch* when success is measured by usage. Name which of the four levels of the [Generative AI Evaluation Playbook](https://eval.playbook.org.ai/) the plan covers (model, product, user, impact), and for a fuller check of the NGO's ability to evaluate the tool, point the funder to the playbook's [15 questions for funders](https://eval.playbook.org.ai/additional-resources/resources-for-funders) rather than repeating them. Any part that decides who gets help is reviewed as an allocation. Comparing versions of the tool (A/B tests, with a tool such as Evidential) is something the NGO can run itself and shows which version works better; it doesn't show the tool works at all, which needs a comparison with the same support without AI.
+- **If the AI is the intervention** (a tutor, a coach for health workers, an adviser), review how it will be tested, not the model: does it support a worker or replace one, when does a person take over, and which outcome, against which comparison, will show it works ([taxonomy, Section 7](taxonomy.md#when-the-ai-is-the-intervention)). Use the verdicts below for the test plan: *Fits* when the answers are checked on the program's own users and languages before launch and a randomized or A/B comparison on an outcome is planned; *Heavier than needed* when a large impact trial comes before any check that the answers are right and that users change what they do; *Mismatch* when success is measured by usage. Name which of the four levels of the [Generative AI Evaluation Playbook](https://eval.playbook.org.ai/) the plan covers (model, product, user, impact), and for a fuller check of the NGO's ability to evaluate the tool, point the funder to the playbook's [15 questions for funders](https://eval.playbook.org.ai/additional-resources/resources-for-funders) rather than repeating them. After the memo, offer the [evaluation hand-off](#evaluation-hand-off-when-the-ai-is-the-program), filled in for the funder. Any part that decides who gets help is reviewed as an allocation. Comparing versions of the tool (A/B tests, with a tool such as Evidential) is something the NGO can run itself and shows which version works better; it doesn't show the tool works at all, which needs a comparison with the same support without AI.
 - **If a score targets the people served** (fraud, overpayment, eligibility), say so in the memo's first line, and list the safeguards in the readiness check *Scoring the people you serve* as conditions for any funding stage.
 - **Check the budget against *What it takes*** ([Follow-up 4](#what-it-takes-effort-costs-roles-and-timeline)). Under *Suggested funding stages*, name any line the budget leaves out, especially running costs after launch, a maintenance owner and staff time; ask about them in *Questions for the NGO*. Don't judge whether a figure is too high or low; ask how it was estimated.
 - **For an individual donor**, use simpler language and leave out the funding stages unless asked.
