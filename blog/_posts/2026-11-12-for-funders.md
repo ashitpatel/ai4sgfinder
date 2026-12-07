@@ -6,7 +6,7 @@ series: finder
 date: 2026-11-12 00:03:00 +0000
 ---
 
-*Part 10 of 12 in a series on [AI4SG Finder](https://github.com/ashitpatel/ai4sgfinder).*
+*Part 10 of 13 in a series on [AI4SG Finder](https://github.com/ashitpatel/ai4sgfinder).*
 
 The series so far has been written for the people who run programs. This post is for the people who fund them.
 

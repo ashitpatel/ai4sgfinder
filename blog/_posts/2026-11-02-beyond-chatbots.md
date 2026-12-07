@@ -6,7 +6,7 @@ series: finder
 date: 2026-11-02
 ---
 
-*Part 1 of 12 in a series on [AI4SG Finder](https://github.com/ashitpatel/ai4sgfinder), a free, open-source assistant that helps nonprofits choose an AI method for allocating scarce resources.*
+*Part 1 of 13 in a series on [AI4SG Finder](https://github.com/ashitpatel/ai4sgfinder), a free, open-source assistant that helps nonprofits choose an AI method for allocating scarce resources.*
 
 When nonprofits talk about AI, they usually mean chatbots, faster grant writing or summarized reports. Those tools are useful, but they are one kind of AI, and they work on the words around the work.
 
@@ -67,7 +67,7 @@ I wrote this series the same way. I set the direction and made the editorial cal
 
 ## What's next
 
-This is the first of twelve posts. The next five cover the questions the finder asks, the twelve kinds of decision it recognizes, the worked cases behind it, where it fits among related work, and how to adapt it to your field. Three more are about research partners: what J-PAL and CEGA do, and how to use the finder to work with them. The tenth is for funders reviewing a proposal that uses AI, the eleventh is about what a wider scan of the field found that the first one missed, and the last describes ready-made tools to use before and after choosing a method.
+This is the first of thirteen posts. The next five cover the questions the finder asks, the twelve kinds of decision it recognizes, the worked cases behind it, where it fits among related work, and how to adapt it to your field. Three more are about research partners: what J-PAL and CEGA do, and how to use the finder to work with them. The tenth is for funders reviewing a proposal that uses AI, the eleventh is about what a wider scan of the field found that the first one missed, the twelfth describes ready-made tools to use before and after choosing a method, and the last is about testing an AI that is itself the program, with the Generative AI Evaluation Playbook.
 
 **Try it now**, no setup needed: open it in [ChatGPT]({{ site.data.try_links.chatgpt }}), [Claude]({{ site.data.try_links.claude }}) or [Google AI Mode]({{ site.data.try_links.google_ai_mode }}).
 

@@ -5,7 +5,7 @@ layout: post
 series: finder
 ---
 
-*Part 12 of 12 in a series on [AI4SG Finder](https://github.com/ashitpatel/ai4sgfinder).*
+*Part 12 of 13 in a series on [AI4SG Finder](https://github.com/ashitpatel/ai4sgfinder).*
 
 [Part 9]({{ site.baseurl }}/research-partners/) split the work with research partners into *upstream*, before a program builds anything, and *downstream*, once it has something to test. Tools split the same way. Upstream tools help you find out whether a method is worth it: how it compares with a simple rule on your own records, what it would cost, and whether a change helps. Downstream tools run the method you chose, or check that it keeps working.
 

@@ -9,10 +9,11 @@ Try it now in [ChatGPT]({{ site.data.try_links.chatgpt }}), [Claude]({{ site.dat
 
 More in the repository:
 
-- [Worked cases](https://github.com/ashitpatel/ai4sgfinder/tree/main/docs/cases): 25 cases. Sixteen interview examples across health, conservation, disaster preparedness, food security and more; seven funder reviews, including a benefit-fraud score and an AI tutor; and two cases where a tool feeds the decision, such as an ECG model for cardiac risk.
+- [Worked cases](https://github.com/ashitpatel/ai4sgfinder/tree/main/docs/cases): 26 cases. Sixteen interview examples across health, conservation, disaster preparedness, food security and more; seven funder reviews, including a benefit-fraud score and an AI tutor; and three cases where a tool feeds the decision, such as an ECG model for cardiac risk and an AI farm adviser's flag.
 - [Scanning the field](https://github.com/ashitpatel/ai4sgfinder/blob/main/docs/scanning.md): how the project looks for AI-for-good work it doesn't yet cover, and the [latest scan](https://github.com/ashitpatel/ai4sgfinder/blob/main/docs/plans/expanded-scan.md).
 - [Tutorials](https://github.com/ashitpatel/ai4sgfinder/tree/main/docs/tutorials): how each method works, with runnable code.
 - [Ready-made tools]({{ site.baseurl }}/ready-made-tools/): free tools for testing a method before building it and for running it once chosen (Part 12).
+- [When the AI is the program]({{ site.baseurl }}/evaluation-playbook/): testing a tutor or an adviser with the Generative AI Evaluation Playbook (Part 13).
 - [Replay kit](https://github.com/ashitpatel/ai4sgfinder/tree/main/tools/replay-kit): Excel workbooks that test a simple rule against current practice and a model on your own past records, a monthly health check for a tool in use, and a worksheet for what a model costs to set up and run.
 - [Where it fits](https://github.com/ashitpatel/ai4sgfinder/blob/main/docs/landscape.md): how the project compares with related AI-for-good programs.
 - [Building from scratch](https://github.com/ashitpatel/ai4sgfinder/blob/main/docs/building-from-scratch.md): the prompts used to build it.

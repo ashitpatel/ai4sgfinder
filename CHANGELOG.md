@@ -2,6 +2,10 @@
 
 Each release on GitHub attaches the ready-to-use files from `dist/` and, from 1.7.0, the replay kit's workbooks. The version lives in [`VERSION`](VERSION).
 
+## Unreleased
+
+- **Blog Part 13, [*When the AI is the program*](https://ashitpatel.github.io/ai4sgfinder/evaluation-playbook/):** the Generative AI Evaluation Playbook's four levels and minimum checks, the engagement trap, its 15 questions for funders, how it fits with choosing a method (Case 26), what changed in 1.13.0, and using the playbook with an AI assistant through the evaluation hand-off. The series now counts thirteen parts.
+
 ## 1.13.0 — 2026-12-07
 
 - **Evaluation hand-off** ([playbook](prompt/knowledge/playbook.md#evaluation-hand-off-when-the-ai-is-the-program)): when the AI is itself the program, the assistant offers, after the recommendation or the funder memo, a prompt filled in from the user's answers. The user pastes it into an assistant that has the Generative AI Evaluation Playbook (NotebookLM or the playbook's Claude skill first), which then guides them through the four levels using only the playbook, citing a section for each point. The Finder doesn't run that guide or reproduce the playbook's text, which has no license. Case 26 shows a filled-in example; Case 25 offers it to the funder.
