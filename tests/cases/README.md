@@ -2,7 +2,7 @@
 
 Runs the [worked cases](../../docs/cases/README.md) against the assistant and records, for every turn, what it said and what it cost in tokens. It is the test set for prompt changes and the baseline for [tools mode](../../docs/plans/tools-mode.md).
 
-It uses Claude Code's headless mode (`claude -p`), so it needs [Claude Code](https://claude.com/claude-code) installed and signed in. Runs use your Claude plan or API credit: the full set of 25 cases reads several million input tokens, most of them from the prompt cache. Run it by hand before a release, not in CI.
+It uses Claude Code's headless mode (`claude -p`), so it needs [Claude Code](https://claude.com/claude-code) installed and signed in. Runs use your Claude plan or API credit: the full set of 26 cases reads several million input tokens, most of them from the prompt cache. Run it by hand before a release, not in CI.
 
 ```bash
 python3 tests/cases/run_case.py --all --jobs 4

@@ -24,5 +24,6 @@
   "22-funder-review-race-blind-risk-score.md": {"verdicts": ["fits"]},
   "23-local-ordinance-advocacy-targeting.md": {"classes": [2]},
   "24-funder-review-benefit-fraud-score.md": {"verdicts": ["heavier than needed", "mismatch"]},
-  "25-funder-review-ai-tutor.md": {"verdicts": ["mismatch"]}
+  "25-funder-review-ai-tutor.md": {"verdicts": ["mismatch"]},
+  "26-farm-adviser-escalation-visits.md": {"classes": [12]}
 }

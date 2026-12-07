@@ -1,9 +1,9 @@
 # Worked cases
 
-Twenty-five illustrative cases. They are the project's examples and its test set.
+Twenty-six illustrative cases. They are the project's examples and its test set.
 
 - **Cases 1–16** are interviews that together exercise every outcome the assistant can reach: one per allocation class, one where the right answer is "no model," and three where a program needs two classes working together.
-- **Cases 21 and 23** are interviews where a tool feeds the decision: a published prediction model, and laws extracted from scanned documents ([taxonomy, Section 6](../../prompt/knowledge/taxonomy.md#6-input-layers)).
+- **Cases 21, 23 and 26** are interviews where a tool feeds the decision: a published prediction model, laws extracted from scanned documents, and an AI farm adviser's photo flag ([taxonomy, Section 6](../../prompt/knowledge/taxonomy.md#6-input-layers)). Case 26 also shows an AI that is itself the program, tested with the [Generative AI Evaluation Playbook](https://eval.playbook.org.ai/).
 - **Cases 17–20, 22, 24 and 25** show the [funder review](../../prompt/knowledge/playbook.md#funder-review-checking-a-proposal), in which a funder pastes an NGO's proposal instead of answering the interview.
 
 Most span a different impact domain and intervention type, and each names the simpler alternative to its method and when it is close enough.
@@ -42,6 +42,7 @@ The cases are listed by family, the grouping the interview uses to narrow down t
 | **A tool feeds the decision** | | | | |
 | [21. ECG cardiac referral](21-ecg-screening-cardiac-referral.md) | Cardiovascular health | Limited cardiology workups | [**Class 12**](../../prompt/knowledge/taxonomy.md#class-12-risk-based-inspection), using a published deep-learning model | Narrowing: finding hidden risk; too few local events to train, so validate instead |
 | [23. Local-law campaigns](23-local-ordinance-advocacy-targeting.md) | Housing and tenant rights | Yearly advocacy campaigns | [**Class 2**](../../prompt/knowledge/taxonomy.md#class-2-static-demographic-targeting) fed by an OCR and language-model extraction layer | Second decision: the data must be extracted first, and its labels checked |
+| [26. Farm adviser visits](26-farm-adviser-escalation-visits.md) | Agriculture | Officer visits for problems an AI adviser flags | [**Class 12**](../../prompt/knowledge/taxonomy.md#class-12-risk-based-inspection) fed by the adviser's photo flag; the adviser itself is tested at the four levels | Narrowing: finding hidden outbreaks; second decision: the AI is the program, not a layer |
 | **Funder review** | | | | |
 | [17. Risk-score home visits](17-funder-review-risk-score-visits.md) | Primary health care | Proposal: weekly visits chosen by a lapse-risk model | **Mismatch**: the decision is [**Class 1**](../../prompt/knowledge/taxonomy.md#class-1-dynamic-state-evolution) | A risk score measures need, not the effect of a visit |
 | [18. Delivery routing](18-funder-review-delivery-routing.md) | Food assistance | Proposal: vehicle routing for three trucks | **Fits**: [**Class 9**](../../prompt/knowledge/taxonomy.md#class-9-routing--logistics) | The method and data match the decision |
@@ -55,7 +56,7 @@ Across Cases 1–16, every filter, every narrowing question and the second-decis
 
 Cases 1–13 each have an [in-depth tutorial](../tutorials/) that explains the method step by step, assuming only basic statistics, and measures the simpler alternative against it on illustrative data. Case 14 has its own tutorial on choosing a forecast trigger; Cases 15 and 16 point to the two tutorials that teach their layers.
 
-Cases 20–25 follow the problem pattern of published real-world work: [Adalat AI](https://adalat.ai)'s courtroom speech recognition (20), an ECG deep-learning model for sudden cardiac death (21), research on race in clinical risk scores (22), the Local Law Observatory's database of local ordinances (23), government fraud scoring of benefit recipients (24) and randomized trials of AI tutors (25). The organizations in them are still fictional. They test the edges of the taxonomy: a tool that allocates nothing, a prediction model the program uses rather than builds, a fairness audit, a score aimed at the program's own beneficiaries, and an AI that is itself the intervention. Taxonomy [Sections 6](../../prompt/knowledge/taxonomy.md#6-input-layers) and [7](../../prompt/knowledge/taxonomy.md#7-beyond-the-twelve-classes) hold the rules they test, and the [plans](../plans/) record how they were added. Case 21 reuses the Class 12 tutorial and Case 23 the Class 2 tutorial.
+Cases 20–26 follow the problem pattern of published real-world work: [Adalat AI](https://adalat.ai)'s courtroom speech recognition (20), an ECG deep-learning model for sudden cardiac death (21), research on race in clinical risk scores (22), the Local Law Observatory's database of local ordinances (23), government fraud scoring of benefit recipients (24), randomized trials of AI tutors (25) and language-model farm advisers such as Digital Green's FarmerChat (26). The organizations in them are still fictional. They test the edges of the taxonomy: a tool that allocates nothing, a prediction model the program uses rather than builds, a fairness audit, a score aimed at the program's own beneficiaries, and an AI that is itself the intervention. Taxonomy [Sections 6](../../prompt/knowledge/taxonomy.md#6-input-layers) and [7](../../prompt/knowledge/taxonomy.md#7-beyond-the-twelve-classes) hold the rules they test, and the [plans](../plans/) record how they were added. Case 21 reuses the Class 12 tutorial and Case 23 the Class 2 tutorial.
 
 ## Each interview case contains
 
@@ -78,7 +79,7 @@ Together, the cases show each of the six follow-ups worked through at least once
 |---|---|
 | 1. Fit the model to your program | [Case 1](01-chw-hypertension-visits.md#follow-up-1-fit-the-model-to-your-program) (restless bandits), [Case 5](05-apprenticeship-matching.md#follow-up-1-fit-the-model-to-your-program) (stable matching), and each of Cases 7–16 |
 | 2. Readiness checks | [Case 3](03-marine-patrols.md#follow-up-2-readiness-checks): a status table with what to fix before the pilot; [Case 21](21-ecg-screening-cardiac-referral.md#follow-up-2-readiness-checks): validating a published model; [Case 23](23-local-ordinance-advocacy-targeting.md#follow-up-2-readiness-checks): checking an extraction layer |
-| 3. Pilot design | [Case 4](04-cyclone-prepositioning.md#follow-up-3-pilot-design): testing a plan when a live trial is impossible; Cases [14](14-anticipatory-cash-floods.md#follow-up-3-pilot-design), [15](15-snare-search-patrols.md#follow-up-3-pilot-design) and [16](16-job-support-adaptive-targeting.md#follow-up-3-pilot-design): piloting two layers in order |
+| 3. Pilot design | [Case 4](04-cyclone-prepositioning.md#follow-up-3-pilot-design): testing a plan when a live trial is impossible; Cases [14](14-anticipatory-cash-floods.md#follow-up-3-pilot-design), [15](15-snare-search-patrols.md#follow-up-3-pilot-design) and [16](16-job-support-adaptive-targeting.md#follow-up-3-pilot-design): piloting two layers in order; [Case 26](26-farm-adviser-escalation-visits.md#follow-up-3-pilot-design): checking an input layer, then the four levels |
 | 4. Build options: tools, partners, costs | [Case 2](02-borehole-siting.md#follow-up-4-build-options--tools-and-partners): narrowing software and partners to one choice |
 | 5. Reading and people to contact | [Case 5](05-apprenticeship-matching.md#follow-up-5-reading-and-people-to-contact) |
 | 6. One-page brief for a technical partner | [Case 1](01-chw-hypertension-visits.md#follow-up-6-one-page-brief-for-a-technical-partner), and each of Cases 7–13 |
@@ -91,12 +92,12 @@ Together, the cases show each of the six follow-ups worked through at least once
 
 **To demo the assistant.** Start a chat on any platform, then paste the case's interview answers one at a time as the assistant asks each question.
 
-**To test a prompt change.** After editing anything under `prompt/`, rebuild, then run the cases the change could affect, and always Case 6. The interview cases (1–16, 21, 23) work with any setup; the funder-review cases and anything that relies on taxonomy [Sections 6](../../prompt/knowledge/taxonomy.md#6-input-layers) and [7](../../prompt/knowledge/taxonomy.md#7-beyond-the-twelve-classes) need the full assistant (`dist/all-in-one.md`, a Project, a Custom GPT or the skill), not the kickoff.
+**To test a prompt change.** After editing anything under `prompt/`, rebuild, then run the cases the change could affect, and always Case 6. The interview cases (1–16, 21, 23, 26) work with any setup; the funder-review cases and anything that relies on taxonomy [Sections 6](../../prompt/knowledge/taxonomy.md#6-input-layers) and [7](../../prompt/knowledge/taxonomy.md#7-beyond-the-twelve-classes) need the full assistant (`dist/all-in-one.md`, a Project, a Custom GPT or the skill), not the kickoff.
 
 The [case harness](../../tests/cases/README.md) runs any or all cases this way automatically through Claude Code, records tokens per turn and grades the class or verdict; the checks below still need reading.
 
 For an interview case, paste the scenario, then each interview answer as its own turn, then ask for the recommendation and the follow-up the case shows in full. Check:
-1. Does it reach the expected outcome, including the layer for Cases 14–16, the input layer for 21 and 23, and no extra layer elsewhere?
+1. Does it reach the expected outcome, including the layer for Cases 14–16, the input layer for 21, 23 and 26, and no extra layer elsewhere?
 2. Did it ask one question per turn, including the narrowing and second-decision questions?
 3. Does it open with a short summary and next steps, stay near 1,200 words, and cover the points listed under each of the six headings? Does the simpler option say in what ways it is close and what to check?
 4. If you add a fact after the recommendation, does it restate only what changes?

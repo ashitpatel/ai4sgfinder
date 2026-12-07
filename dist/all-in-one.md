@@ -881,6 +881,19 @@ Recommend the smallest pilot that can show the approach works better than curren
 | [11 — Network Seeding](taxonomy.md#class-11-network-seeding) | Randomly assign villages or sites to model-chosen seeds or the usual choice (staff picks or random); compare how far the message reached | 2–6 months |
 | [12 — Risk-Based Inspection](taxonomy.md#class-12-risk-based-inspection) | Split the next batch of inspections between the model's list and the current method; compare problems found per inspection | 1–3 months |
 
+### The four levels, for a tool that allocates
+
+The [Generative AI Evaluation Playbook](https://eval.playbook.org.ai/) tests an AI product at four levels: model, product, user and impact. Funders who use it will look for the same steps in an allocation tool. Name them in a pilot plan, a partner brief or a funding stage, so the program's evidence reads in their terms. The playbook itself is written for generative AI products; this table adapts its levels to an allocation tool.
+
+| Level | The question, for a tool that allocates | Where the Finder checks it |
+|---|---|---|
+| **1. Model** | Does the list or plan beat current practice and the simple option on past records, and is it calibrated and fair for each group? | The replay before the pilot (the replay kit for Classes 1, 2, 10 and 12); the readiness check *Simpler option tested*; the fairness audit for a risk score |
+| **2. Use** | Do staff get the list on time and act on it? How often do they override it, and why? | The pilot's records of overrides; the monthly health check's share of the list followed |
+| **3. Intermediate outcome** | Does the first thing the decision should change, change? More problems found per inspection, better adherence among those visited, fewer refusals of a placement | The pilot's success measure against current practice; the health check's comparison with the random share, by group |
+| **4. Impact** | Does the program's final outcome improve against a comparison? | A randomized pilot when the class allows it, or an evaluation with a research partner once the three-part test in [Follow-up 4](#follow-up-4-build-options--tools-and-partners) is met |
+
+Take the levels in order, but expect to loop back: a fall at level 2 or 3 usually sends the team back to level 1. Don't fund or plan a level-4 evaluation before levels 1–3 hold. When the AI is itself the program, as with a tutor or an adviser, use the playbook's own levels and minimum checks instead ([taxonomy, Section 7](taxonomy.md#when-the-ai-is-the-intervention)).
+
 ---
 
 ## Follow-up 4: Build options — tools and partners
@@ -1161,7 +1174,7 @@ For a funder, by default a foundation program officer, reviewing an NGO's propos
 | **Mismatch** | The method belongs to a different class from the decision | A risk score ranking the "highest-need" where the real question is whom the help changes (Class 7, or Class 1 if repeated); a fixed or predicted patrol schedule against people who adapt (Class 3); a plan built on average years for rare disasters (Class 4); central assignment where both sides choose (Class 5); a chatbot proposed for what is really an allocation decision |
 | **No model needed** | Supply roughly meets demand, few decisions are made, or a written rule captures most of the value | An AI system to decide pantry quantities when every household already gets served |
 
-**Funding stages.** Suggest stages that release money as the evidence comes in, matched to the funder's risk appetite; if they fund only proven programs, say which stage the proposal has reached.
+**Funding stages.** Suggest stages that release money as the evidence comes in, matched to the funder's risk appetite; if they fund only proven programs, say which stage the proposal has reached. The stages follow the [four levels](#the-four-levels-for-a-tool-that-allocates): testing on past records is level 1, the pilot shows levels 2 and 3, and an impact evaluation (level 4) comes only after scale-up has shown them holding.
 1. **Test on past records** (small grant, weeks): replay last year's decisions under the proposed model and under the simpler option, counting the model's full cost. For one-off decisions (Classes 2 and 4), compare plans instead. Release the next stage only if the gap is worth that cost. For Classes 1, 2, 10 and 12, the NGO can run this test itself, before any build money, with the [replay kit](https://github.com/ashitpatel/ai4sgfinder/tree/main/tools/replay-kit) workbook for the class; say which.
 2. **Pilot** ([Follow-up 3](#follow-up-3-pilot-design)): against current practice, with one or two success measures and a harm measure agreed in advance, a fixed duration, and the old process kept available.
 3. **Scale**: with a named maintenance owner, a written fallback rule, and the replay kit's monthly health check (or the same measures) reported at each review: whether staff follow the tool, whether it beats a random share, and how each group fares. Suggest an evaluation only if the program passes the three-part test in [Follow-up 4](#follow-up-4-build-options--tools-and-partners); evaluation funding from J-PAL, CEGA or IPA goes through their researchers, so the NGO approaches them with a researcher.

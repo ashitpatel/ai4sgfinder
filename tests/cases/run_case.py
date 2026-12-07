@@ -2,7 +2,7 @@
 (`claude -p`), one turn per scripted answer, and log every turn's tokens.
 
     python3 tests/cases/run_case.py 01-chw-hypertension-visits.md          # one case
-    python3 tests/cases/run_case.py --all --jobs 4                          # all 25
+    python3 tests/cases/run_case.py --all --jobs 4                          # all 26
     python3 tests/cases/run_case.py --mode kickoff 19-funder-review-screening-chatbot.md
     python3 tests/cases/run_case.py 01-chw-hypertension-visits.md "4"       # then ask for Follow-up 4
     python3 tests/cases/report.py tests/cases/runs/<run>                    # grade and summarise

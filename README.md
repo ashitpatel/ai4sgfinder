@@ -175,7 +175,7 @@ Choosing the wrong class wastes money and can do harm: visits pile up on people 
 
 ### Worked cases, tutorials and the playbook
 
-- **[Worked cases](docs/cases/README.md)**: 25 cases. Sixteen interview cases cover one for each class, a "no model" case and three that combine two classes, across health, water, conservation, disaster preparedness, youth employment, food security, civic participation, resettlement and environmental health. Seven show the funder review. Two more interview cases follow real projects where a tool feeds the decision: a published ECG model, and laws extracted from scanned documents. Each case also works through the follow-ups, and together they are the test set for prompt changes.
+- **[Worked cases](docs/cases/README.md)**: 26 cases. Sixteen interview cases cover one for each class, a "no model" case and three that combine two classes, across health, water, conservation, disaster preparedness, youth employment, food security, civic participation, resettlement and environmental health. Seven show the funder review. Three more interview cases have a tool that feeds the decision: two follow real projects (a published ECG model, and laws extracted from scanned documents), and one pairs an AI farm adviser with the officer visits it flags. Each case also works through the follow-ups, and together they are the test set for prompt changes.
 - **[Tutorials](docs/tutorials/README.md)**: how each method works, one per single-class case plus one for the flood-trigger case, assuming only basic statistics, each with a runnable program that measures the simpler alternative against the method.
 - **[Replay kit](tools/replay-kit/README.md)**: three Excel workbooks that replay your past records under current practice, a simple rule and a model, on your own computer: a one-off choice of who gets something, a weekly visit list and a waitlist. A fourth, a monthly health check, tracks a tool once it is in use: whether staff follow it, whether it beats a random share, its calibration and how each group fares. A fifth adds up what a model costs to set up and run against the simple rule.
 - **[Implementation playbook](prompt/knowledge/playbook.md)**: what comes after choosing an approach: fitting it to your program, readiness checks, pilot design, tools and pro bono partners, reading, and a brief for a technical partner.
@@ -215,7 +215,7 @@ dist/                     <- generated, ready to paste or upload (do not edit)
 examples/                 API chat scripts for Claude, OpenAI, Gemini
 scripts/build.py          regenerates dist/ and .claude-plugin/ from prompt/ and VERSION
 VERSION, CHANGELOG.md     release version and notes
-docs/cases/               25 worked cases (16 interview outcomes, 7 funder reviews, 2 with an input layer); also the manual test set
+docs/cases/               26 worked cases (16 interview outcomes, 7 funder reviews, 3 with an input layer); also the manual test set
 docs/tutorials/           in-depth method walkthroughs (Cases 1–14), with runnable code
 docs/plans/               dated records of larger changes, with the research behind them
 docs/scanning.md          how to repeat the scan for AI-for-good work the project doesn't cover
