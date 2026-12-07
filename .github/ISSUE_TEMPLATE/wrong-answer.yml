@@ -1,0 +1,61 @@
+name: The assistant got my case wrong
+description: A class, verdict, follow-up or citation that doesn't fit your program. Reports like this become worked cases.
+title: "Wrong answer: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Reports like this are how the worked cases and the prompt improve.
+
+        **Don't paste records about named people**, or anything confidential about your program. Describe the fields and give counts instead, as you would in the chat.
+  - type: dropdown
+    id: setup
+    attributes:
+      label: Which setup did you use?
+      options:
+        - A one-click link or the kickoff pasted as a first message
+        - Claude Project, Custom GPT or Gem (the full setup)
+        - Claude Skill or Claude Code plugin
+        - An API or Google AI Studio with all-in-one.md
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Assistant and model, if you know it
+      placeholder: e.g. Claude Opus 5.5, ChatGPT, Gemini
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What went wrong?
+      options:
+        - The class or the layer
+        - The funder-review verdict
+        - A follow-up (fit, readiness, pilot, tools and partners, reading, brief)
+        - A citation, figure, tool or partner that is wrong or invented
+        - The interview itself (too many questions, skipped one, wrong language)
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: situation
+    attributes:
+      label: Your situation, in brief
+      description: What is allocated, to whom, how often, and roughly how many. Or, for a funder review, the proposal in a few lines.
+    validations:
+      required: true
+  - type: textarea
+    id: answer
+    attributes:
+      label: What the assistant said
+      description: The part that's wrong. A short excerpt is enough; the session record from the end of a chat helps if you have it.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected, and why
+    validations:
+      required: true

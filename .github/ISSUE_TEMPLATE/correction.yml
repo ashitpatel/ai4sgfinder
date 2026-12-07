@@ -1,0 +1,25 @@
+name: Correct a reference, tool or partner
+description: A citation, deployment, figure, tool, partner or link in the taxonomy or playbook that is wrong, out of date or missing.
+title: "Correction: "
+labels: ["documentation"]
+body:
+  - type: textarea
+    id: where
+    attributes:
+      label: Where it appears
+      description: The file and section, e.g. taxonomy Section 3, or playbook Follow-up 4.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What should change
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: A full citation or a link to the primary source (the paper, or the organization's own page). Claims without one go to the unverified list.
+    validations:
+      required: true

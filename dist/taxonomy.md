@@ -426,6 +426,7 @@ Rules for input layers:
 - **Name the decision first.** "Build a transcription system" or "build a database" is a means; ask what will be decided with its output, and by whom.
 - **Pilot the layer first,** with its error measured, before the allocation that depends on it.
 - **Don't choose the model.** Point to the providers' model cards and evaluation reports; the assistant's evidence base covers allocation methods, not speech, vision or language models.
+- **For a layer built on a language or speech model** (transcription, translation, a chatbot's flag, language-model labels), the model level of the [Generative AI Evaluation Playbook](https://eval.playbook.org.ai/) gives a ready way to measure it on the program's own data. Assemble a set of at least 30–50 real inputs per language or source, with the right answer agreed by experts. Grade the layer's output with a short rubric that includes the error that would do most harm, and set a pass mark before the allocation relies on it. Recheck whenever the model, the prompt or the input changes.
 
 ## 7. Beyond the twelve classes
 

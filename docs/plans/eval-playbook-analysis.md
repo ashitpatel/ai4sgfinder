@@ -60,7 +60,7 @@ The overlap is real but small. It is concentrated in the corner that AI4SG Finde
 
 ## 4. Recommendations
 
-Ordered by value for effort. R1–R5 were implemented on 2026-12-07; Cases 19, 25 and the new Case 26 pass in the harness. Before citing anything else, verify it under the evidence integrity rules.
+Ordered by value for effort. R1–R8 were implemented on 2026-12-07; Cases 19, 25 and the new Case 26 pass in the harness. R9 (outreach) is left to the project's author. Before citing anything else, verify it under the evidence integrity rules.
 
 ### High value, small changes
 
