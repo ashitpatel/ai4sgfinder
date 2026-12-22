@@ -110,7 +110,7 @@ def run(case_file, extra, mode, out, model):
         import build
         pages = ["dist/full-prompt.md"] + ([build.TOOLS_PAGE] if kind == "funder" else [])
         opened = "\n\n".join(f'<page path="{p}">\n{(REPO / p).read_text()}\n</page>' for p in pages)
-        turns[0] = f"{build.trial_kickoff('main')}\n\n{opened}\n\n{turns[0]}"
+        turns[0] = f"{build.page_message()}\n\n{opened}\n\n{turns[0]}"
     out.mkdir(parents=True, exist_ok=True)
     path = out / case_file.replace(".md", ".json")
     record = {"case": case_file, "kind": kind, "mode": mode, "started": dt.datetime.now().isoformat(timespec="seconds"),

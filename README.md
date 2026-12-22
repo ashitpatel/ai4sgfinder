@@ -111,7 +111,7 @@ The kickoff is shorter than the full prompt and carries only the core verified r
 ### Full version in pages (link on trial)
 The kickoff leaves out most of the reference material, and [`dist/all-in-one.md`](dist/all-in-one.md) is too long for many chats. [`dist/full-prompt.md`](dist/full-prompt.md) is a main page (about 63,000 characters) with everything the interview and recommendation need. It links to three more pages for [tools and proposals](dist/full-prompt-tools-and-proposals.md), [follow-ups 1 to 3](dist/full-prompt-follow-ups-1-3.md) and [follow-ups 4 to 6](dist/full-prompt-follow-ups-4-6.md). Attach the main page to a chat and ask the assistant to follow it. If it can't open one of the other pages when it needs it, attach that too.
 
-Each page carries check codes, which the assistant repeats, so a missing code shows that it read only part of the page. `python3 scripts/build.py --trial-link` prints a Google AI Mode link that asks it to read the main page from GitHub, with short rules in case it can't. Whether Google AI Mode reads the whole page is not yet tested, so the links under *Try it now* still use the kickoff.
+Each page carries check codes, which the assistant repeats, so a missing code shows that it read only part of the page. `python3 scripts/build.py --page-link` prints a Google AI Mode link that asks it to read the main page from GitHub. Whether Google AI Mode reads the whole page is not yet tested, so the links under *Try it now* still use the kickoff.
 
 ### NotebookLM, for looking things up
 [NotebookLM](https://notebooklm.google.com) answers only from the sources you give it and shows the passage each answer came from. That suits checking a class, a reference or a funder-review rule. It isn't set up to run the interview, so use one of the setups above for a recommendation. Create a notebook and add [`dist/taxonomy.md`](dist/taxonomy.md) and [`dist/playbook.md`](dist/playbook.md) as sources; if it won't take the files, paste their text as a copied-text source.
@@ -216,7 +216,7 @@ prompt/
   knowledge/playbook.md   <- source of truth: follow-ups and the funder review
   kickoff.md              <- hand-condensed paste-in version of the prompt
   full-prompt.md          <- layout of the paged full prompt's main page
-  trial-kickoff.md        <- on trial: a link message that loads the full prompt
+  page-link.md            <- on trial: a link message that loads the full prompt
 dist/                     <- generated, ready to paste or upload (do not edit)
   instructions.md         system prompt for Projects, Custom GPTs, Gems
   taxonomy.md             knowledge file to upload alongside it

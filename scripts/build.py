@@ -13,10 +13,10 @@ VERSION, then run:
 It also writes dist/full-prompt*.md, the whole assistant split into a main page and
 three pages opened when needed, each with check codes that show whether an assistant
 read all of it. On trial, and not used by any published link: a Google AI Mode link that
-asks the assistant to read the main page on GitHub, with short rules in case it can't.
+asks the assistant to read the main page on GitHub.
 
-    python3 scripts/build.py --trial-link            # the page on main
-    python3 scripts/build.py --trial-link --ref REF  # on a branch or tag
+    python3 scripts/build.py --page-link            # the page on main
+    python3 scripts/build.py --page-link --ref REF  # on a branch or tag
 """
 
 import argparse
@@ -35,7 +35,7 @@ TAXONOMY = ROOT / "prompt" / "knowledge" / "taxonomy.md"
 PLAYBOOK = ROOT / "prompt" / "knowledge" / "playbook.md"
 KICKOFF = ROOT / "prompt" / "kickoff.md"
 FULL_PROMPT = ROOT / "prompt" / "full-prompt.md"
-TRIAL_KICKOFF = ROOT / "prompt" / "trial-kickoff.md"
+PAGE_MESSAGE = ROOT / "prompt" / "page-link.md"
 README = ROOT / "README.md"
 POSTS = ROOT / "blog" / "_posts"
 SITE_URL = "https://ashitpatel.github.io/ai4sgfinder"
@@ -65,8 +65,9 @@ REPO_URL = "https://github.com/ashitpatel/ai4sgfinder"
 GPT_INSTRUCTIONS_LIMIT = 8000
 # The kickoff is pasted as a chat message; stay under the tightest common input box.
 KICKOFF_LIMIT = 4000
-# Google AI Mode was seen to cut a link at about 2,048 characters; leave room for what it adds.
-TRIAL_LINK_LIMIT = 1950
+# Google AI Mode answered this short a message, gave no response to one of 1,193 characters full of
+# instructions, and cut a link at about 2,048 characters.
+PAGE_MESSAGE_LIMIT = 300
 
 ATTACHED_REF = "The attached reference, **AI4SG Allocation Taxonomy**,"
 SKILL_REF = "The reference file `references/taxonomy.md` (**AI4SG Allocation Taxonomy**)"
@@ -159,7 +160,7 @@ def render() -> dict[str, bytes]:
         }],
     }
 
-    trial_link("main")  # fails if the link has grown too long
+    page_message()  # fails if the trial message has grown too long
     links = try_links(kickoff)
     readme = with_try_links(README.read_text(), links)
     citation = CITATION_TEMPLATE.format(
@@ -302,19 +303,18 @@ def full_prompt_pages(prompt: str, version: str) -> dict[str, str]:
     }
 
 
-def trial_kickoff(ref: str) -> str:
-    """The trial link's message: read the main page on GitHub, or use the short rules."""
+def page_message(ref: str = "main") -> str:
+    """The first message that asks an assistant to read the full prompt on GitHub."""
     url = f"{REPO_URL}/blob/{urllib.parse.quote(ref)}/dist/full-prompt.md"
-    return TRIAL_KICKOFF.read_text().replace("{{URL}}", url).strip()
+    text = PAGE_MESSAGE.read_text().replace("{{URL}}", url).strip()
+    if len(text) > PAGE_MESSAGE_LIMIT:
+        sys.exit(f"error: the page-link message is {len(text)} characters; keep it under {PAGE_MESSAGE_LIMIT}.")
+    return text
 
 
-def trial_link(ref: str) -> str:
-    """The trial Google AI Mode link, short enough not to be cut."""
-    link = TRY_LINK_BASES["Google AI Mode"] + urllib.parse.quote_plus(trial_kickoff(ref))
-    if len(link) > TRIAL_LINK_LIMIT:
-        sys.exit(f"error: the trial link is {len(link)} characters; keep it under {TRIAL_LINK_LIMIT}. "
-                 f"Shorten {TRIAL_KICKOFF.name}.")
-    return link
+def page_link(ref: str = "main") -> str:
+    """A Google AI Mode link carrying that message."""
+    return TRY_LINK_BASES["Google AI Mode"] + urllib.parse.quote_plus(page_message(ref))
 
 
 CITATION_TEMPLATE = """\
@@ -436,14 +436,14 @@ def as_json(data: dict) -> str:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--check", action="store_true", help="verify generated files are up to date")
-    parser.add_argument("--trial-link", action="store_true",
-                        help="print the trial Google AI Mode link and write nothing")
+    parser.add_argument("--page-link", action="store_true",
+                        help="print the Google AI Mode link to the full prompt and write nothing")
     parser.add_argument("--ref", default="main",
-                        help="with --trial-link: the branch or tag holding the main page")
+                        help="with --page-link: the branch or tag holding the main page")
     args = parser.parse_args()
 
-    if args.trial_link:
-        print(trial_link(args.ref))
+    if args.page_link:
+        print(page_link(args.ref))
         return
 
     outputs = render()
