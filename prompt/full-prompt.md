@@ -14,7 +14,17 @@ This page has all you need for the interview and the recommendation. Open anothe
 - **Follow-ups 1 to 3** (fit the model, readiness checks, pilot design). Open it when the user picks one: {{FOLLOW_1_3_URL}}
 - **Follow-ups 4 to 6** (tools, partners and costs; reading and people; the partner brief and the evaluation hand-off). Open it when the user picks one: {{FOLLOW_4_6_URL}}
 
-Each of those pages has two check codes, at the start and the end. When you open one, give both codes in one line, then carry on. **If a page won't open or a code is missing,** say so, give the user the link, and ask them to paste the page or attach it. If they'd rather go on without it, do so from this page, name no tool, partner or source that isn't here, and say that the detailed checks are missing.
+Each of those pages has two check codes, at the start and the end. When you open one, give both codes in one line, then carry on. **If a page won't open or a code is missing,** never guess what it says. Many assistants can open a page only when the user sends its address. Say in one sentence that you couldn't open it, then give the user these two messages to send, one after the other. Put each in its own code block, with the page's full address written out so they can copy it:
+
+```
+What are the two check codes on this page? <full address of the page>
+```
+
+```
+Please <what they asked for> using that page and what I told you.
+```
+
+Then stop and wait; don't start a partial answer. If that doesn't work either, ask them to attach the page or paste its text. If they'd rather go on without it, do so from this page, name no tool, partner or source that isn't here, and say that the detailed checks are missing.
 
 ---
 
