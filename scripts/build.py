@@ -9,9 +9,18 @@ VERSION, then run:
 
     python3 scripts/build.py          # regenerate dist/ and .claude-plugin/
     python3 scripts/build.py --check  # fail if any generated file is stale (used in CI)
+
+It also writes dist/full-prompt*.md, the whole assistant split into a main page and
+three pages opened when needed, each with check codes that show whether an assistant
+read all of it. On trial, and not used by any published link: a Google AI Mode link that
+asks the assistant to read the main page on GitHub, with short rules in case it can't.
+
+    python3 scripts/build.py --trial-link            # the page on main
+    python3 scripts/build.py --trial-link --ref REF  # on a branch or tag
 """
 
 import argparse
+import hashlib
 import io
 import json
 import re
@@ -25,6 +34,8 @@ PROMPT = ROOT / "prompt" / "system-prompt.md"
 TAXONOMY = ROOT / "prompt" / "knowledge" / "taxonomy.md"
 PLAYBOOK = ROOT / "prompt" / "knowledge" / "playbook.md"
 KICKOFF = ROOT / "prompt" / "kickoff.md"
+FULL_PROMPT = ROOT / "prompt" / "full-prompt.md"
+TRIAL_KICKOFF = ROOT / "prompt" / "trial-kickoff.md"
 README = ROOT / "README.md"
 POSTS = ROOT / "blog" / "_posts"
 SITE_URL = "https://ashitpatel.github.io/ai4sgfinder"
@@ -54,6 +65,8 @@ REPO_URL = "https://github.com/ashitpatel/ai4sgfinder"
 GPT_INSTRUCTIONS_LIMIT = 8000
 # The kickoff is pasted as a chat message; stay under the tightest common input box.
 KICKOFF_LIMIT = 4000
+# Google AI Mode was seen to cut a link at about 2,048 characters; leave room for what it adds.
+TRIAL_LINK_LIMIT = 1950
 
 ATTACHED_REF = "The attached reference, **AI4SG Allocation Taxonomy**,"
 SKILL_REF = "The reference file `references/taxonomy.md` (**AI4SG Allocation Taxonomy**)"
@@ -146,6 +159,7 @@ def render() -> dict[str, bytes]:
         }],
     }
 
+    trial_link("main")  # fails if the link has grown too long
     links = try_links(kickoff)
     readme = with_try_links(README.read_text(), links)
     citation = CITATION_TEMPLATE.format(
@@ -162,6 +176,7 @@ def render() -> dict[str, bytes]:
         "dist/playbook.md": playbook,
         "dist/all-in-one.md": all_in_one,
         "dist/kickoff.md": kickoff,
+        **full_prompt_pages(prompt, version),
         f"dist/{SKILL_NAME}.zip": skill_zip(skill_files(SKILL_NAME)),
         "dist/claude-plugin/.claude-plugin/plugin.json": as_json(plugin_manifest),
         ".claude-plugin/marketplace.json": as_json(marketplace),
@@ -171,6 +186,135 @@ def render() -> dict[str, bytes]:
     for name, content in skill_files(PLUGIN_SKILL_NAME).items():
         out[f"dist/claude-plugin/skills/{PLUGIN_SKILL_NAME}/{name}"] = content
     return {k: v.encode() if isinstance(v, str) else v for k, v in out.items()}
+
+
+# ---- the full prompt, split into pages an assistant can open from GitHub
+
+TOOLS_PAGE = "dist/full-prompt-tools-and-proposals.md"
+FOLLOW_1_3_PAGE = "dist/full-prompt-follow-ups-1-3.md"
+FOLLOW_4_6_PAGE = "dist/full-prompt-follow-ups-4-6.md"
+CODE_WORDS = ("BIRCH", "CEDAR", "CORAL", "DELTA", "EMBER", "FJORD", "GROVE", "HERON",
+              "IVORY", "LOTUS", "MAPLE", "OTTER", "PEARL", "QUARTZ", "RIVER", "TULIP")
+# Section 3 lists the twelve classes' evidence first, then evidence for Sections 6 and 7.
+OTHER_EVIDENCE = "**Input layers and fairness checks**"
+UNVERIFIED = "### Unverified claims"
+# True of the short links, not of these pages.
+NOT_IN_LINKS = (" The one-click links don't carry this file, so users of those links won't hear "
+                "of the kit unless they ask.")
+
+
+def cut(text: str, marker: str, where: str) -> tuple[str, str]:
+    """Split text before a marker that must appear exactly once."""
+    if text.count(marker) != 1:
+        sys.exit(f"error: expected {marker!r} once in {where}, found {text.count(marker)}")
+    before, after = text.split(marker)
+    return before, marker + after
+
+
+def sections(path: Path, headings: list[str]) -> list[str]:
+    """A knowledge file as [introduction, section, ...]; fails if its sections aren't these."""
+    parts = re.split(r"(?m)^(?=## )", path.read_text())
+    found = [p.splitlines()[0] for p in parts[1:]]
+    if len(found) != len(headings) or not all(f.startswith(h) for f, h in zip(found, headings)):
+        sys.exit(f"error: {path.name} has changed sections; place each one in a full-prompt page. "
+                 f"Found: {found}")
+    return [re.sub(r"\n---\s*\Z", "", p.rstrip()).rstrip() for p in parts]
+
+
+def plain_links(text: str) -> str:
+    """Keep web links; reduce links inside the knowledge files to their words."""
+    return re.sub(r"\[([^\]]+)\]\((?!https?://)[^)]*\)", r"\1", text)
+
+
+def with_codes(text: str, count: int) -> str:
+    """Fill in the check codes. They change with the text, so an old copy can be spotted."""
+    digest = hashlib.sha256(text.encode()).digest()
+    words = list(CODE_WORDS)
+    for n in range(count):
+        word = words.pop(digest[n * 3] % len(words))
+        number = int.from_bytes(digest[n * 3 + 1:n * 3 + 3], "big") % 9000 + 1000
+        slot = f"{{{{CODE_{n + 1}}}}}"
+        if text.count(slot) != 1:
+            sys.exit(f"error: a full-prompt page needs {slot} once")
+        text = text.replace(slot, f"{word}-{number}")
+    left = re.findall(r"\{\{\w+\}\}", text)
+    if left:
+        sys.exit(f"error: a full-prompt page still has placeholders: {', '.join(sorted(set(left)))}")
+    return text
+
+
+def extra_page(title: str, version: str, *parts: str) -> str:
+    """One of the pages the main page points to."""
+    head = (f"# AI4SG Finder full prompt: {title}\n\n"
+            f"**Version {version}. Check code 1 of 2: {{{{CODE_1}}}}**\n\n"
+            "This page adds to the main page of the AI4SG Finder prompt. Give the user both check "
+            "codes, here and at the end, copied from the page; never guess one. Then go on with "
+            "the conversation, still following the main page.")
+    text = "\n\n---\n\n".join([head, *(plain_links(p) for p in parts),
+                                "**Check code 2 of 2: {{CODE_2}}**"]) + "\n"
+    return with_codes(text, 2)
+
+
+def full_prompt_pages(prompt: str, version: str) -> dict[str, str]:
+    """The whole assistant as a main page and three pages opened when needed."""
+    tax = sections(TAXONOMY, [f"## {n}. " for n in range(1, 8)])
+    play = sections(PLAYBOOK, [f"## Follow-up {n}: " for n in range(1, 7)] + ["## Funder review: "])
+    class_evidence, rest = cut(tax[3], OTHER_EVIDENCE, "taxonomy Section 3")
+    other_evidence, unverified = cut(rest, UNVERIFIED, "taxonomy Section 3")
+
+    # The introductions: drop the title and the guide for people reading the file directly.
+    def intro(text: str) -> str:
+        paras = [p for p in text.split("\n\n")[1:] if not p.startswith("**Reading this yourself?**")]
+        return "\n\n".join(paras)
+
+    before, after = cut(intro(play[0]), NOT_IN_LINKS, "the playbook's introduction")
+    assistant_notes = "## Notes for every follow-up\n\n" + before + after[len(NOT_IN_LINKS):]
+
+    blob = f"{REPO_URL}/blob/main"
+    values = {
+        "VERSION": version,
+        "TOOLS_URL": f"{blob}/{TOOLS_PAGE}",
+        "FOLLOW_1_3_URL": f"{blob}/{FOLLOW_1_3_PAGE}",
+        "FOLLOW_4_6_URL": f"{blob}/{FOLLOW_4_6_PAGE}",
+        "REPLAY_URL": f"{REPO_URL}/tree/main/tools/replay-kit",
+        "INSTRUCTIONS": prompt.replace(
+            ATTACHED_REF, "Part 2 of this page, the **AI4SG Allocation Taxonomy**, with its *Tools and "
+            "proposals* page,").replace(
+            ATTACHED_PLAYBOOK, "The **AI4SG Implementation Playbook**, on the other pages,").strip(),
+        "SECTION_1": tax[1],
+        "SECTION_2": tax[2],
+        "SECTION_3": class_evidence.rstrip() + "\n\n" + unverified,
+        "SECTION_4": tax[4],
+        "SECTION_5": tax[5],
+    }
+    main_page = FULL_PROMPT.read_text()
+    for key, value in values.items():
+        slot = f"{{{{{key}}}}}"
+        if main_page.count(slot) != 1:
+            sys.exit(f"error: {FULL_PROMPT.name} needs {slot} once")
+        main_page = main_page.replace(slot, plain_links(value))
+    return {
+        "dist/full-prompt.md": with_codes(main_page, 3),
+        TOOLS_PAGE: extra_page("tools and proposals", version, play[7], tax[6], tax[7],
+                               "## 3. Deployment evidence for Sections 4 to 7\n\n" + other_evidence.strip()),
+        FOLLOW_1_3_PAGE: extra_page("follow-ups 1 to 3", version, assistant_notes, *play[1:4]),
+        FOLLOW_4_6_PAGE: extra_page("follow-ups 4 to 6", version, assistant_notes, *play[4:7]),
+    }
+
+
+def trial_kickoff(ref: str) -> str:
+    """The trial link's message: read the main page on GitHub, or use the short rules."""
+    url = f"{REPO_URL}/blob/{urllib.parse.quote(ref)}/dist/full-prompt.md"
+    return TRIAL_KICKOFF.read_text().replace("{{URL}}", url).strip()
+
+
+def trial_link(ref: str) -> str:
+    """The trial Google AI Mode link, short enough not to be cut."""
+    link = TRY_LINK_BASES["Google AI Mode"] + urllib.parse.quote_plus(trial_kickoff(ref))
+    if len(link) > TRIAL_LINK_LIMIT:
+        sys.exit(f"error: the trial link is {len(link)} characters; keep it under {TRIAL_LINK_LIMIT}. "
+                 f"Shorten {TRIAL_KICKOFF.name}.")
+    return link
 
 
 CITATION_TEMPLATE = """\
@@ -264,6 +408,7 @@ def llms_txt(version: str) -> str:
         f"- [Taxonomy]({blob}/prompt/knowledge/taxonomy.md): the twelve classes, the decision tree, verified evidence, simpler options, input layers",
         f"- [Implementation playbook]({blob}/prompt/knowledge/playbook.md): the six follow-ups and the funder review",
         f"- [Kickoff]({blob}/dist/kickoff.md): the short version, pasted as a first message",
+        f"- [Full prompt in pages]({blob}/dist/full-prompt.md): the whole assistant as a main page and three pages opened when needed, with check codes",
         "",
         "## Docs",
         "",
@@ -291,7 +436,15 @@ def as_json(data: dict) -> str:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--check", action="store_true", help="verify generated files are up to date")
+    parser.add_argument("--trial-link", action="store_true",
+                        help="print the trial Google AI Mode link and write nothing")
+    parser.add_argument("--ref", default="main",
+                        help="with --trial-link: the branch or tag holding the main page")
     args = parser.parse_args()
+
+    if args.trial_link:
+        print(trial_link(args.ref))
+        return
 
     outputs = render()
 
@@ -313,6 +466,9 @@ def main() -> None:
     print(f"instructions: {len(outputs['dist/instructions.md'].decode())} / "
           f"{GPT_INSTRUCTIONS_LIMIT} characters")
     print(f"kickoff: {len(outputs['dist/kickoff.md'].decode())} / {KICKOFF_LIMIT} characters")
+    for path, data in outputs.items():
+        if path.startswith("dist/full-prompt"):
+            print(f"{path}: {len(data.decode())} characters")
 
 
 if __name__ == "__main__":

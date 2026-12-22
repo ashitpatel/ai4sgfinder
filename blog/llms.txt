@@ -11,6 +11,7 @@ Release 1.13.0. To run the assistant, use the full text below as the system prom
 - [Taxonomy](https://github.com/ashitpatel/ai4sgfinder/blob/main/prompt/knowledge/taxonomy.md): the twelve classes, the decision tree, verified evidence, simpler options, input layers
 - [Implementation playbook](https://github.com/ashitpatel/ai4sgfinder/blob/main/prompt/knowledge/playbook.md): the six follow-ups and the funder review
 - [Kickoff](https://github.com/ashitpatel/ai4sgfinder/blob/main/dist/kickoff.md): the short version, pasted as a first message
+- [Full prompt in pages](https://github.com/ashitpatel/ai4sgfinder/blob/main/dist/full-prompt.md): the whole assistant as a main page and three pages opened when needed, with check codes
 
 ## Docs
 

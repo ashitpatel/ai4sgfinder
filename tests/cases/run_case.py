@@ -10,6 +10,8 @@
 Modes:
   chat     the all-in-one file (dist/all-in-one.md) as the system prompt
   kickoff  the one-click kickoff pasted into the first message, with a neutral system prompt
+  full     the trial link's message with dist/full-prompt.md supplied as the opened page (and the
+           tools-and-proposals page for a funder review), with a neutral system prompt
 
 Each case's transcript, with tokens, cost and time per turn, is written as JSON to the
 run folder (default tests/cases/runs/<date>-<mode>/, which git ignores). Runs cost tokens:
@@ -28,6 +30,7 @@ REPO = Path(__file__).resolve().parents[2]
 CASES = REPO / "docs" / "cases"
 ALL_IN_ONE = REPO / "dist" / "all-in-one.md"
 KICKOFF = REPO / "dist" / "kickoff.md"
+sys.path.insert(0, str(REPO / "scripts"))
 
 REC = re.compile(r"(?is)what kind of problem.*simpler option")
 MEMO = re.compile(r"(?is)verdict.*(funding stages|evidence check)|(funding stages|evidence check).*verdict")   # a memo, not a request for context
@@ -75,7 +78,7 @@ def script(case_file):
 
 def ask(msg, sid, mode, model, cwd):
     cmd = ["claude", "-p", msg, "--tools", "", "--output-format", "json", "--setting-sources", ""]
-    if mode == "kickoff":
+    if mode in ("kickoff", "full"):
         cmd += ["--system-prompt", "You are a helpful assistant."]
     else:
         cmd += ["--system-prompt-file", str(ALL_IN_ONE)]
@@ -103,6 +106,11 @@ def run(case_file, extra, mode, out, model):
     turns, kind = script(case_file)
     if mode == "kickoff":
         turns[0] = KICKOFF.read_text() + "\n\n" + turns[0]
+    if mode == "full":
+        import build
+        pages = ["dist/full-prompt.md"] + ([build.TOOLS_PAGE] if kind == "funder" else [])
+        opened = "\n\n".join(f'<page path="{p}">\n{(REPO / p).read_text()}\n</page>' for p in pages)
+        turns[0] = f"{build.trial_kickoff('main')}\n\n{opened}\n\n{turns[0]}"
     out.mkdir(parents=True, exist_ok=True)
     path = out / case_file.replace(".md", ".json")
     record = {"case": case_file, "kind": kind, "mode": mode, "started": dt.datetime.now().isoformat(timespec="seconds"),
@@ -137,7 +145,7 @@ def main():
     ap.add_argument("case", nargs="?", help="case file name in docs/cases")
     ap.add_argument("extra", nargs="*", help="turns to send after the recommendation or memo")
     ap.add_argument("--all", action="store_true", help="run every case")
-    ap.add_argument("--mode", choices=["chat", "kickoff"], default="chat")
+    ap.add_argument("--mode", choices=["chat", "kickoff", "full"], default="chat")
     ap.add_argument("--out", type=Path, help="run folder")
     ap.add_argument("--model", help="model to pass to claude -p")
     ap.add_argument("--jobs", type=int, default=1, help="cases to run at once")
