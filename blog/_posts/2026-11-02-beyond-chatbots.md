@@ -69,7 +69,7 @@ I wrote this series the same way. I set the direction and made the editorial cal
 
 This is the first of thirteen posts. The next five cover the questions the finder asks, the twelve kinds of decision it recognizes, the worked cases behind it, where it fits among related work, and how to adapt it to your field. Three more are about research partners: what J-PAL and CEGA do, and how to use the finder to work with them. The tenth is for funders reviewing a proposal that uses AI, the eleventh is about what a wider scan of the field found that the first one missed, the twelfth describes ready-made tools to use before and after choosing a method, and the last is about testing an AI that is itself the program, with the Generative AI Evaluation Playbook.
 
-**Try it now**, no setup needed: open it in [ChatGPT]({{ site.data.try_links.chatgpt }}), [Claude]({{ site.data.try_links.claude }}) or [Google AI Mode]({{ site.data.try_links.google_ai_mode }}).
+**Try it now**, no setup needed: open it in [ChatGPT]({{ site.data.try_links.chatgpt }}), [Claude]({{ site.data.try_links.claude }}) or [Google AI Mode]({{ site.data.try_links.google_ai_mode }}). On Google AI Mode, once it shows three check codes, type: *Please help me with my program using the steps on that page. Start with the first question.*
 
 Thank you to the Stanford Alumni Alliance on Innovation for Global Impact, its co-hosts and everyone at the round table for the discussion and questions that shaped it.
 
