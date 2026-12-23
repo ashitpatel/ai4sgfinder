@@ -14,7 +14,8 @@ body:
     attributes:
       label: Which setup did you use?
       options:
-        - A one-click link or the kickoff pasted as a first message
+        - The ChatGPT or Claude link, or the kickoff pasted as a first message
+        - The Google AI Mode link
         - Claude Project, Custom GPT or Gem (the full setup)
         - Claude Skill or Claude Code plugin
         - An API or Google AI Studio with all-in-one.md

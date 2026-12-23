@@ -15,7 +15,7 @@ python3 tests/cases/report.py tests/cases/runs/<run folder>
 - **One case:** `python3 tests/cases/run_case.py 01-chw-hypertension-visits.md`
 - **Then a follow-up:** add the turns to send after the recommendation, e.g. `... 01-chw-hypertension-visits.md "4"` for Follow-up 4.
 - **The one-click kickoff instead of the full setup:** `--mode kickoff`.
-- **The paged full prompt, as if the trial link had opened it:** `--mode full`. Interviews get the main page only; funder reviews also get the tools-and-proposals page.
+- **The paged full prompt, as if the Google AI Mode link had opened it:** `--mode full`. Interviews get the main page only; funder reviews also get the tools-and-proposals page.
 - **Another model:** `--model <name>`.
 
 ## What it does

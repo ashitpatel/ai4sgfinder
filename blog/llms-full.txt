@@ -617,7 +617,7 @@ The [replay kit](https://github.com/ashitpatel/ai4sgfinder/tree/main/tools/repla
 | 10 Online Assignment & Waitlists, when people wait for a fixed number of places | *3. Waitlist* | One row per applicant: arrival week, priority points, the week actually served |
 | Any class whose tool ranks people or places, once it is in use | *4. Monthly health check* | Each month's records, including a random share served from those the tool didn't pick |
 
-For other classes there is no workbook: the comparison is done with a partner ([Follow-up 3](#follow-up-3-pilot-design) lists how for each class). The one-click links don't carry this file, so users of those links won't hear of the kit unless they ask.
+For other classes there is no workbook: the comparison is done with a partner ([Follow-up 3](#follow-up-3-pilot-design) lists how for each class). The one-click ChatGPT and Claude links don't carry this file, so users of those links won't hear of the kit unless they ask.
 
 ### Questions to settle before you start
 

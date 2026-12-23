@@ -5,7 +5,7 @@ title: About
 
 [AI4SG Finder](https://github.com/ashitpatel/ai4sgfinder) is a free, open-source prompt for ChatGPT, Claude, Gemini and other assistants. It interviews an NGO or public agency about a resource it allocates, such as home visits, patrols, wells or placements, and recommends one of twelve classes of method, or no model at all. A funder can paste an NGO's proposal instead and get a review memo, and an NGO can check its own proposal the same way before sending it ([Part 10]({{ site.baseurl }}/for-funders/)).
 
-Try it now in [ChatGPT]({{ site.data.try_links.chatgpt }}), [Claude]({{ site.data.try_links.claude }}) or [Google AI Mode]({{ site.data.try_links.google_ai_mode }}) (the interview, and a short version of the funder review), or set up the [full version](https://github.com/ashitpatel/ai4sgfinder#quick-start). On Google AI Mode, once it shows three check codes, type: *Please help me with my program using the steps on that page. Start with the first question.*
+Try it now in [ChatGPT]({{ site.data.try_links.chatgpt }}), [Claude]({{ site.data.try_links.claude }}) or [Google AI Mode]({{ site.data.try_links.google_ai_mode }}) (the interview and a recommendation), or set up the [full version](https://github.com/ashitpatel/ai4sgfinder#quick-start). On Google AI Mode, once it shows three check codes, type: *Please help me with my program using the steps on that page. Start with the first question.*
 
 More in the repository:
 

@@ -43,7 +43,7 @@ If the key column is missing, start recording it now; the replay can run next ye
 
 ## What AI4SG Finder does with the kit
 
-The assistant points to the workbook for your class, by name and link, where it tells you to test on past records: in the recommendation's *simpler option*, the readiness check *Simpler option tested*, pilot design, the partner brief and a funder's review memo. Pilot design also asks for a random share and the monthly health check after launch. It never asks for your records in the chat; if you share a workbook's summary figures, it interprets them. The one-click links don't carry the playbook, so they won't mention the kit unless you ask.
+The assistant points to the workbook for your class, by name and link, where it tells you to test on past records: in the recommendation's *simpler option*, the readiness check *Simpler option tested*, pilot design, the partner brief and a funder's review memo. Pilot design also asks for a random share and the monthly health check after launch. It never asks for your records in the chat; if you share a workbook's summary figures, it interprets them. The one-click ChatGPT and Claude links don't carry the playbook, so they won't mention the kit unless you ask.
 
 ## What a replay can and can't tell you
 

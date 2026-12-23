@@ -30,13 +30,13 @@ Expect five to nine short questions, about ten to fifteen minutes, then a long w
 
 ### Which way to use it
 
-The one-click links are the fastest start, but they cover the interview and at most a short funder memo. For the follow-ups, the full funder review and the fuller evidence, set up the full version once.
+The one-click links are the fastest start, but they cover the interview and at most a short funder memo. The Google AI Mode link goes further: it reads the full version, but you may need to paste in a short message each time it needs another page. For regular use, set up the full version once.
 
 | You want to | Use | Setup | What you get |
 |---|---|---|---|
-| Try the interview now | A one-click link above | None | The interview and a recommendation, with core references only |
+| Try the interview now | A one-click link above | None | The interview and a recommendation. ChatGPT and Claude have core references only; Google AI Mode has the full evidence list |
 | Use it regularly with your team | A Claude Project, Custom GPT or Gem ([Quick start](#quick-start)) | About 5 minutes | Everything: follow-ups, funder review, full evidence, the checks for tools that feed a decision |
-| Review a proposal, as a funder or for your own NGO | The full setup; a one-click link gives only a short memo | About 5 minutes | A review memo with the playbook's checks ([what to paste](#if-youre-a-funder)) |
+| Review a proposal, as a funder or for your own NGO | The full setup, or the Google AI Mode link; the ChatGPT and Claude links give only a short memo | About 5 minutes | A review memo with the playbook's checks ([what to paste](#if-youre-a-funder)) |
 | Run it from code or Claude Code | [APIs](#apis) or the [Claude Code plugin](#claude) | A few minutes | Everything |
 
 ## What a session looks like
@@ -110,7 +110,7 @@ Then type `/ai4sg-finder:finder`, or just ask Claude for help choosing an alloca
 Assistants such as Perplexity Spaces let you save instructions and attach files. Paste [`dist/instructions.md`](dist/instructions.md) as the instructions and upload [`dist/taxonomy.md`](dist/taxonomy.md) and [`dist/playbook.md`](dist/playbook.md) as files. If there is no file upload, paste [`dist/all-in-one.md`](dist/all-in-one.md) as the instructions instead, provided the field accepts it (about 170,000 characters, which many instruction fields won't).
 
 ### Any browser assistant, no setup
-For assistants with no place for custom instructions, such as Google AI Mode in Search, Gemini in Chrome, Microsoft Copilot, or a fresh chat in any app, paste [`dist/kickoff.md`](dist/kickoff.md) as your **first message**. It is a condensed version (under 4,000 characters, so it fits most chat boxes) that asks the assistant to take on the role and start the interview.
+For assistants with no place for custom instructions, such as Gemini in Chrome, Microsoft Copilot, or a fresh chat in any app, paste [`dist/kickoff.md`](dist/kickoff.md) as your **first message**. It is a condensed version (under 4,000 characters, so it fits most chat boxes) that asks the assistant to take on the role and start the interview. **For Google AI Mode, use the link under [Try it now](#try-it-now) instead:** in our tests, long pasted messages got no response there.
 
 The kickoff is shorter than the full prompt and carries only the core verified references, so expect less detailed evidence sections. It still offers the six follow-ups, but without the playbook they rely on the assistant's general knowledge; for tools, partners and reading, check the [playbook](prompt/knowledge/playbook.md) yourself. Assistants without saved instructions can also drift out of the role in a long chat; paste it again if that happens.
 
@@ -144,7 +144,7 @@ python3 examples/claude_chat.py
 
 ### If you're a funder
 
-Use the full setup: the one-click links give only a short memo, without the playbook's checks for tools that feed a decision, scores aimed at beneficiaries or AI that is the program. Paste the proposal and say you're reviewing it. Include your own context in the same message, or the assistant will ask for it before writing:
+Use the full setup, or the Google AI Mode link, which gives you two short messages to send so it can open the review page. The ChatGPT and Claude links give only a short memo, without the playbook's checks for tools that feed a decision, scores aimed at beneficiaries or AI that is the program. Paste the proposal and say you're reviewing it. Include your own context in the same message, or the assistant will ask for it before writing:
 
 ```
 I'm reviewing a proposal.

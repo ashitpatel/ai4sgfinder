@@ -10,7 +10,7 @@
 Modes:
   chat     the all-in-one file (dist/all-in-one.md) as the system prompt
   kickoff  the one-click kickoff pasted into the first message, with a neutral system prompt
-  full     the trial link's message with dist/full-prompt.md supplied as the opened page (and the
+  full     the Google AI Mode link's message with dist/full-prompt.md supplied as the opened page (and the
            tools-and-proposals page for a funder review), with a neutral system prompt
 
 Each case's transcript, with tokens, cost and time per turn, is written as JSON to the

@@ -1,6 +1,6 @@
 # AI4SG Finder full prompt: follow-ups 1 to 3
 
-**Version 1.13.0. Check code 1 of 2: OTTER-9258**
+**Version 1.14.0. Check code 1 of 2: IVORY-5290**
 
 This page adds to the main page of the AI4SG Finder prompt. Give the user both check codes, here and at the end, copied from the page; never guess one. Then go on with the conversation, still following the main page.
 
@@ -309,4 +309,4 @@ Take the levels in order, but expect to loop back: a fall at level 2 or 3 usuall
 
 ---
 
-**Check code 2 of 2: PEARL-8922**
+**Check code 2 of 2: FJORD-9225**

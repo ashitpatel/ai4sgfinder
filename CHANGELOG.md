@@ -2,11 +2,12 @@
 
 Each release on GitHub attaches the ready-to-use files from `dist/` and, from 1.7.0, the replay kit's workbooks. The version lives in [`VERSION`](VERSION).
 
-## Unreleased
+## 1.14.0 — 2026-12-22
 
 - **Funder review of scores aimed at the people served:** the memo now asks what share of the problem is fraud, honest mistakes or agency error, and starts with a random sample reviewed by a person instead of a test on past investigations. A Google AI Mode run of Case 24 had missed both.
-- **The full prompt in pages,** for assistants that can open a link or take an attachment but not the whole all-in-one file: a main page, [`dist/full-prompt.md`](dist/full-prompt.md), and three pages opened when needed, each with check codes that show whether all of it was read. The "Open in Google AI Mode" link now asks it to read the main page, and the README says what to type next; the ChatGPT and Claude links are unchanged. The case harness gains `--mode full`. In ten cases on Claude Sonnet, run once each, a blind reviewer preferred its answers to the kickoff's in eight, mostly for using the verified evidence. It named the main class no more reliably than the kickoff; in Case 14 it often put the layer first, so the main page now says which of two decisions comes first.
+- **The full prompt in pages,** for assistants that can open a link or take an attachment but not the whole all-in-one file: a main page, [`dist/full-prompt.md`](https://github.com/ashitpatel/ai4sgfinder/blob/main/dist/full-prompt.md), and three pages opened when needed, each with check codes that show whether all of it was read. The "Open in Google AI Mode" link now asks it to read the main page, and the README says what to type next; the ChatGPT and Claude links are unchanged. The case harness gains `--mode full`. In ten cases on Claude Sonnet, run once each, a blind reviewer preferred its answers to the kickoff's in eight, mostly for using the verified evidence. It named the main class no more reliably than the kickoff; in Case 14 it often put the layer first, so the main page now says which of two decisions comes first.
 - **Blog Part 13, [*When the AI is the program*](https://ashitpatel.github.io/ai4sgfinder/evaluation-playbook/):** the Generative AI Evaluation Playbook's four levels and minimum checks, the engagement trap, its 15 questions for funders, how it fits with choosing a method (Case 26), what changed in 1.13.0, and using the playbook with an AI assistant through the evaluation hand-off. The series now counts thirteen parts.
+- **Browser-assistant advice brought up to date** in the README, docs and blog: which link carries which version, and why not to paste a long prompt into Google AI Mode.
 
 ## 1.13.0 — 2026-12-07
 

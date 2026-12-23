@@ -1,6 +1,6 @@
 # AI4SG Finder full prompt: tools and proposals
 
-**Version 1.13.0. Check code 1 of 2: CEDAR-1412**
+**Version 1.14.0. Check code 1 of 2: OTTER-3218**
 
 This page adds to the main page of the AI4SG Finder prompt. Give the user both check codes, here and at the end, copied from the page; never guess one. Then go on with the conversation, still following the main page.
 
@@ -221,4 +221,4 @@ The expanded scan found decisions that look new but are usually variants of an e
 
 ---
 
-**Check code 2 of 2: HERON-3421**
+**Check code 2 of 2: RIVER-2045**

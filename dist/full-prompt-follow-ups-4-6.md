@@ -1,6 +1,6 @@
 # AI4SG Finder full prompt: follow-ups 4 to 6
 
-**Version 1.13.0. Check code 1 of 2: OTTER-2953**
+**Version 1.14.0. Check code 1 of 2: MAPLE-5066**
 
 This page adds to the main page of the AI4SG Finder prompt. Give the user both check codes, here and at the end, copied from the page; never guess one. Then go on with the conversation, still following the main page.
 
@@ -348,4 +348,4 @@ Then remind the user that the result is the playbook's guidance, not the Finder'
 
 ---
 
-**Check code 2 of 2: IVORY-4450**
+**Check code 2 of 2: BIRCH-9014**

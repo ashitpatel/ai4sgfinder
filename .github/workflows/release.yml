@@ -52,6 +52,10 @@ jobs:
             dist/playbook.md \
             dist/all-in-one.md \
             dist/kickoff.md \
+            dist/full-prompt.md \
+            dist/full-prompt-tools-and-proposals.md \
+            dist/full-prompt-follow-ups-1-3.md \
+            dist/full-prompt-follow-ups-4-6.md \
             dist/ai4sg-finder.zip \
             tools/replay-kit/1-pick-n-once.xlsx \
             tools/replay-kit/2-weekly-visit-list.xlsx \

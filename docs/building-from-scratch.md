@@ -115,7 +115,7 @@ Below are a system prompt, a reference document and a follow-up guide from a des
 
 - Work out the best format for each platform. Keep one source of truth so the versions can't drift apart, and add a build check that fails when they do.
 - Check each platform's current limits, such as instruction length, and stay within them. Keep the core instructions within the strictest platform's limit, and move the reference document and follow-up guide into knowledge files.
-- For Claude, also package it as a skill. For assistants with no system-prompt field, write one kickoff message the user pastes at the start of a chat, within that assistant's message limit.
+- For Claude, also package it as a skill. For assistants with no system-prompt field, write one kickoff message the user pastes at the start of a chat, within that assistant's message limit. For assistants that can open a link but not take a long message, generate one page with the full prompt on GitHub, with check codes at the start, middle and end, and make the link a short question about that page.
 - Define each class once, and link every mention of a class name to its definition.
 - Write a README that explains how to use each version.
 - Use the Apache 2.0 licence.

@@ -200,7 +200,7 @@ CODE_WORDS = ("BIRCH", "CEDAR", "CORAL", "DELTA", "EMBER", "FJORD", "GROVE", "HE
 OTHER_EVIDENCE = "**Input layers and fairness checks**"
 UNVERIFIED = "### Unverified claims"
 # True of the short links, not of these pages.
-NOT_IN_LINKS = (" The one-click links don't carry this file, so users of those links won't hear "
+NOT_IN_LINKS = (" The one-click ChatGPT and Claude links don't carry this file, so users of those links won't hear "
                 "of the kit unless they ask.")
 
 
